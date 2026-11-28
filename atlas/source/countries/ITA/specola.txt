@@ -1,0 +1,34 @@
+@city castelgandolfo | Castel Gandolfo (Roma) | 12.65, 41.75
+
+@inst Vatican Observatory (Specola Vaticana)
+city: castelgandolfo
+type: observatory
+url: https://www.vaticanobservatory.org/
+research: Khoa học hành tinh và thiên thạch (bộ sưu tập thiên thạch Vatican), quang phổ và phân loại sao, sao biến quang, thiên hà, vũ trụ học và hấp dẫn lượng tử, lịch sử thiên văn, khí quyển; vận hành Kính VATT 1,8 m trên núi Graham (Arizona).
+coverage: full
+structure: Viện nghiên cứu thiên văn của Tòa Thánh (Vatican), đặt ở Ý, trực thuộc Phủ Thống đốc Nhà nước Thành Vatican, do Dòng Tên điều hành; trụ sở ở Castel Gandolfo và Nhóm Nghiên cứu Đài thiên văn Vatican (VORG) ở Tucson; giám đốc Richard D'Souza, S.J.
+structureUrl: https://vaticanobservatory.org/about/team
+scope: Đủ nhân sự nghiên cứu (Castel Gandolfo và Tucson) cùng học giả liên kết theo trang Team (11/2026); không gồm nhân viên hành chính, vận hành kính VATT và Quỹ Đài thiên văn Vatican.
+
+#unit Nhân sự nghiên cứu – Castel Gandolfo
+parent: Vatican Observatory
+topics: Hấp dẫn và vũ trụ học, thiên thạch, khí quyển, thiên văn.
+url: https://vaticanobservatory.org/about/team
+src: https://vaticanobservatory.org/about/team
+p: Richard A. D'Souza, S.J. | Giám đốc Đài thiên văn Vatican; nhà thiên văn | https://vaticanobservatory.org/about/team
+pp: Nhà nghiên cứu | Gabriele Gionti, S.J. (phó giám đốc phụ trách Castel Gandolfo); Christoforus Bayu Risanto, S.J. (khí quyển); Robert J. Macke, S.J. (quản lý bộ sưu tập thiên thạch); Robert Janusz, S.J. (triết học và vật lý); Alessandro Omizzolo; Matteo Galaverni (nhà thiên văn liên kết)
+
+#unit Vatican Observatory Research Group – Tucson
+parent: Vatican Observatory
+topics: Khoa học hành tinh, quang phổ sao, thiên hà, Kính VATT.
+url: https://vaticanobservatory.org/about/team
+src: https://vaticanobservatory.org/about/team
+p: Pavel Gabor, S.J. | Phó giám đốc; phụ trách nhóm Tucson | https://vaticanobservatory.org/about/team
+pp: Nhà nghiên cứu | Guy J. Consolmagno, S.J. (giám đốc danh dự; thiên văn hành tinh); Jean-Baptiste Kikwaya Eluo, S.J.; Richard P. Boyle, S.J. (nhà khoa học kính VATT); Christopher J. Corbally, S.J.; David A. Brown, S.J.
+
+#unit Học giả liên kết (Adjunct Scholars)
+parent: Vatican Observatory
+topics: Thiên văn, vũ trụ học, lịch sử và triết học khoa học.
+url: https://vaticanobservatory.org/about/team
+src: https://vaticanobservatory.org/about/team
+pp: Học giả liên kết | Aldo Altamore; Louis Caruana, S.J.; Ileana Chinnici; Michelle Francl-Donnay; José G. Funes, S.J.; Christopher Graney; Adam Hincks, S.J.; Michael Heller; Dante Minniti; Giuseppe Tanzella-Nitti; Maria Elena Monzani; Claudio Costa

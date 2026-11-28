@@ -1,0 +1,53 @@
+@inst Institut für Sonnenphysik (KIS)
+structure: Institut für Sonnenphysik (KIS), Freiburg, thuộc Hội Leibniz; các mảng: Solar Physics and Stellar Connections, Solar Telescopes, Scientific Instrumentation, Solar Data Center
+structureUrl: https://www.leibniz-kis.de/en/research/
+coverage: full
+scope: Bốn nhóm khoa học đều lấy từ trang nhóm của KIS (Solar Physics and Stellar Connections, Solar Telescopes, Scientific Instrumentation, Science Data Centre). Bộ phận hành chính – kỹ thuật không ghi vào bản đồ.
+
+#unit Solar Physics and Stellar Connections
+kind: Mảng nghiên cứu
+parent: Institut für Sonnenphysik
+topics: Từ trường và nhiệt vành nhật hoa, vết đen Mặt Trời, phân cực quang phổ, truyền bức xạ phi LTE, mô phỏng MHD, lý thuyết dynamo.
+src: https://www.leibniz-kis.de/en/research/solar-physics/team-1/
+pp: Giám đốc khoa học; nghiên cứu viên | Hardi Peter
+pp: Điều phối nhóm; nghiên cứu viên; liên lạc sứ mệnh Sunrise | Juan Manuel Borrero
+pp: NCV | Nazaret Bello Gonzalez; Gregory Fleishman; Iaroslav Gorbachev; Andrey Gorobets; Ivan Milic; Rolf Schlichenmaier; Matthias Schubert; Taras Yakobchuk
+pp: NCV — Privatdozent Universität Freiburg | Petri Käpylä
+pp: NCV — liên lạc sứ mệnh Solar Orbiter | Gangadharan Vigeesh
+pp: PD | Tatiana Kaltman; Andrés Vicente Arévalo
+pp: NCS | Markus Schmassmann; Helena Vila Crespo
+pp: THS | Stefani Kecman
+pp: Sinh viên trợ lý | Gaojian Liu; Jan Buttler
+pp: Sinh viên cử nhân | Paulina Schillinger
+
+#unit Solar Telescopes
+kind: Nhóm nghiên cứu (thuộc Dept. Observatory & Instrumentation)
+parent: Institut für Sonnenphysik (KIS)
+topics: Vận hành và phát triển kính thiên văn Mặt Trời Đức tại Teide (GREGOR, VTT); quang học thích ứng (MCAO); vật lý Mặt Trời thực nghiệm, từ tính Mặt Trời.
+note: GSTOT = German Solar Telescopes at the Observatorio del Teide.
+src: https://www.leibniz-kis.de/en/research/solar-telescopes/team
+pp: Trưởng nhóm; quản lý khoa học GSTOT | Rolf Schlichenmaier
+pp: Nhà khoa học; quản lý kỹ thuật GSTOT | Reiner Volkmer
+pp: Nhà khoa học | Thomas Berkefeld; Sergio Javier González Manrique
+pp: Phó giám đốc bộ phận PB2 — vật lý Mặt Trời lý thuyết | Jozef Bruls
+pp: Nhân viên kỹ thuật (hệ điều khiển, điện tử) | Olivier Grassin; Felix Krämer
+
+#unit Scientific Instrumentation
+parent: KIS
+topics: Phát triển thiết bị đo Mặt Trời: máy quang phổ tạo ảnh VTF cho kính DKIST, cảm biến mặt sóng tương quan cho kính bay khí cầu Sunrise, ổn định ảnh cho PHI trên Solar Orbiter.
+src: https://www.leibniz-kis.de/en/research/scientific-instrumentation/team/
+p: Jozef Bruls | Trưởng nhóm tạm quyền; PI của VTF | https://www.leibniz-kis.de/en/research/scientific-instrumentation/team/
+pp: NCV — quản lý dự án | Michael Sigwarth; Thomas Berkefeld; Reiner Volkmer
+pp: NCV | Thomas Josef Kentischer; Alexander Bell; Matthias Schubert
+pp: Kỹ sư (opto-cơ khí, cơ điện tử, Solar Orbiter) | Andreas Fischer; Clemens Halbgewachs; Eiji Nakai
+
+#unit Science Data Centre (SDC)
+parent: KIS
+topics: Trung tâm dữ liệu khoa học Mặt Trời: hiệu chuẩn, lưu trữ và phân phối dữ liệu GREGOR/VTT/ChroTel, sản phẩm dữ liệu bậc cao, học máy, mô phỏng MHD.
+src: https://sdc.leibniz-kis.de/en/team
+p: Nazaret Bello González | Nhà khoa học dự án chính | https://sdc.leibniz-kis.de/en/team
+p: Peter Caligari | Trưởng dự án; trưởng CNTT | https://sdc.leibniz-kis.de/en/team
+pp: Nhà khoa học dự án | V. Gangadharan; I. Gorbachev; A. Gorobets; T. Yakobchuk
+pp: NCV — mô phỏng MHD | M. Schmassmann
+pp: Kiến trúc hệ thống / CNTT | P. Kehusmaa; A. Hochmuth
+

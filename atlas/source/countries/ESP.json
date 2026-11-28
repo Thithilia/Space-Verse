@@ -1,0 +1,3884 @@
+{
+ "cities": [
+  {
+   "id": "yebes",
+   "city": "Yebes (Guadalajara)",
+   "coordinates": [
+    -3.09,
+    40.52
+   ],
+   "institutions": [
+    {
+     "name": "Observatorio Astronómico Nacional (OAN-IGN) & Observatorio de Yebes",
+     "type": "institute",
+     "research": "Đài thiên văn quốc gia: thiên văn vô tuyến (kính 40 m Yebes, VLBI), hình thành sao, sao tiến hóa, hoá học thiên văn.",
+     "url": "https://astronomia.ign.es/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://astronomia.ign.es/",
+     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "almeria",
+   "city": "Almería (Calar Alto)",
+   "coordinates": [
+    -2.46,
+    36.84
+   ],
+   "institutions": [
+    {
+     "name": "Observatorio de Calar Alto (CAHA)",
+     "type": "institute",
+     "research": "Đài quan sát quang học – hồng ngoại lớn nhất lục địa châu Âu (kính 3,5 m, CARMENES); có chương trình hỗ trợ quan sát.",
+     "url": "https://www.caha.es/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.caha.es/",
+     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "paterna",
+   "city": "Paterna (Valencia)",
+   "coordinates": [
+    -0.44,
+    39.5
+   ],
+   "institutions": [
+    {
+     "name": "Instituto de Física Corpuscular (IFIC, CSIC–UV)",
+     "type": "institute",
+     "research": "Vật lý thiên văn hạt, neutrino (KM3NeT), vũ trụ học lý thuyết, sóng hấp dẫn.",
+     "url": "https://webific.ific.uv.es/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://webific.ific.uv.es/",
+     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "alicante",
+   "city": "Alicante",
+   "coordinates": [
+    -0.51,
+    38.38
+   ],
+   "institutions": [
+    {
+     "name": "Universidad de Alicante — Grupo de Astrofísica Relativista y Cosmología",
+     "type": "university",
+     "research": "Sao neutron, vật lý thiên văn năng lượng cao.",
+     "url": "https://www.ua.es",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ua.es",
+     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "oviedo",
+   "city": "Oviedo",
+   "coordinates": [
+    -5.85,
+    43.36
+   ],
+   "institutions": [
+    {
+     "name": "Universidad de Oviedo — Instituto de Ciencias y Tecnologías Espaciales de Asturias (ICTEA)",
+     "type": "university",
+     "research": "Vũ trụ học (CMB), thiên văn vô tuyến.",
+     "url": "https://www.uniovi.es",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.uniovi.es",
+     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "zaragoza",
+   "city": "Zaragoza",
+   "coordinates": [
+    -0.88,
+    41.65
+   ],
+   "institutions": [
+    {
+     "name": "Universidad de Zaragoza — CAPA (Centro de Astropartículas y Física de Altas Energías)",
+     "type": "university",
+     "research": "Vật chất tối, axion (IAXO), vật lý thiên văn hạt.",
+     "url": "https://capa.unizar.es",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://capa.unizar.es",
+     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "donostia",
+   "city": "Donostia-San Sebastián",
+   "coordinates": [
+    -1.98,
+    43.32
+   ],
+   "institutions": [
+    {
+     "name": "DIPC — Donostia International Physics Center",
+     "type": "institute",
+     "research": "Vũ trụ học, cấu trúc lớn của vũ trụ.",
+     "url": "https://dipc.ehu.eus",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://dipc.ehu.eus",
+     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "bilbao",
+   "city": "Bilbao",
+   "coordinates": [
+    -2.95,
+    43.26
+   ],
+   "institutions": [
+    {
+     "name": "Universidad del País Vasco (UPV/EHU) — Grupo de Ciencias Planetarias",
+     "type": "university",
+     "research": "Khí quyển hành tinh khổng lồ, Sao Hoả.",
+     "url": "https://www.ehu.eus",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ehu.eus",
+     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "torrejon",
+   "city": "Torrejón de Ardoz (INTA)",
+   "coordinates": [
+    -3.45,
+    40.45
+   ],
+   "institutions": [
+    {
+     "name": "INTA — Instituto Nacional de Técnica Aeroespacial",
+     "type": "institute",
+     "research": "Thiết bị vũ trụ, khoa học hành tinh; đồng quản lý CAB.",
+     "url": "https://www.inta.es",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.inta.es",
+     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "teruel",
+   "city": "Teruel",
+   "coordinates": [
+    -1.11,
+    40.34
+   ],
+   "institutions": [
+    {
+     "name": "Centro de Estudios de Física del Cosmos de Aragón (CEFCA)",
+     "type": "institute",
+     "research": "Khảo sát trắc quang đa dải J-PLUS và J-PAS, tiến hóa thiên hà và cụm thiên hà, sao và Ngân Hà, thiên thể nhỏ trong Hệ Mặt Trời, thiên hà vệ tinh và vật chất tối; vận hành Đài thiên văn Javalambre (OAJ).",
+     "url": "https://www.cefca.es/",
+     "coverage": "full",
+     "structure": "Quỹ công do chính quyền Aragón thành lập năm 2008; khối nghiên cứu, Đài thiên văn Javalambre (OAJ) với các bộ phận kỹ thuật, vận hành (DOPC) và xử lý dữ liệu (DPAD), khối truyền thông và hành chính.",
+     "structureUrl": "https://www.cefca.es/cefca_en/team",
+     "scopeNote": "Đủ nhà nghiên cứu, nhà thiên văn kỹ thuật và nhân sự dữ liệu khoa học theo trang Team của CEFCA (11/2026); bỏ kỹ thuật viên phần cứng, quan sát viên, thực tập hè và hành chính.",
+     "units": [
+      {
+       "name": "Nghiên cứu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CEFCA",
+       "topics": "J-PLUS, J-PAS, tiến hóa thiên hà, cụm thiên hà, sao và Ngân Hà, tiểu hành tinh, thiên hà lùn và vật chất tối.",
+       "url": "https://www.cefca.es/cefca_en/team",
+       "researchers": {
+        "people": [
+         {
+          "name": "Javier Cenarro Lagunas",
+          "role": "Giám đốc",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Carlos López San Juan",
+          "role": "Phó giám đốc nghiên cứu",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Alessandro Ederoclite",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Juan Antonio Fernández Ontiveros",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "David Martínez Delgado",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Bojan Novakovic",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Stefano Zarattini",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Borja Anguiano (Ramón y Cajal)",
+          "role": "Nhà nghiên cứu",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Karla Ziboney Arellano Córdova",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Raúl Infante Sainz",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "David Fernández Gil",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Adrián Hidalgo Pinilla",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Sayali Kulkarni",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Francisco Javier Sáez Ruiz",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Mariano Moles Villamate",
+          "role": "Nhà sáng lập",
+          "url": "https://www.cefca.es/cefca_en/team"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cefca.es/cefca_en/team"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      },
+      {
+       "name": "Đài thiên văn Javalambre (OAJ) — vận hành và dữ liệu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CEFCA",
+       "topics": "Vận hành kính JST/T250 và JAST/T80, xử lý và lưu trữ dữ liệu khảo sát, pipeline, phần mềm Gnuastro.",
+       "url": "https://www.cefca.es/cefca_en/team",
+       "researchers": {
+        "people": [
+         {
+          "name": "Antonio Marín-Franch",
+          "role": "Phó giám đốc OAJ, nhà nghiên cứu",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Javier Zaragoza Cardiel",
+          "role": "Nhà nghiên cứu / nhà thiên văn kỹ thuật",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Héctor Vázquez Ramió",
+          "role": "Nhà nghiên cứu / nhà thiên văn kỹ thuật",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Miguel Chioare Díaz Martín",
+          "role": "Nhà nghiên cứu / nhà thiên văn kỹ thuật",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Ramón Iglesias Marzoa",
+          "role": "Nhà nghiên cứu / nhà thiên văn kỹ thuật",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Mohammad Akhlaghi",
+          "role": "Nhà nghiên cứu / nhà thiên văn kỹ thuật",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Antonio Hernán Caballero",
+          "role": "Nhà nghiên cứu / nhà thiên văn kỹ thuật",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Tamara Civera Lorenzo",
+          "role": "Kỹ sư dữ liệu và phần mềm khoa học",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Sepideh Eskandarlou",
+          "role": "Kỹ sư dữ liệu và phần mềm khoa học",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Javier Hernández Fuertes",
+          "role": "Kỹ sư dữ liệu và phần mềm khoa học",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Giacomo Lorenzetti",
+          "role": "Kỹ sư dữ liệu và phần mềm khoa học",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "Alberto Moreno Signes",
+          "role": "Kỹ sư dữ liệu và phần mềm khoa học",
+          "url": "https://www.cefca.es/cefca_en/team"
+         },
+         {
+          "name": "David José Muniesa Gallardo",
+          "role": "Kỹ sư dữ liệu và phần mềm khoa học",
+          "url": "https://www.cefca.es/cefca_en/team"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cefca.es/cefca_en/team"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "villanueva",
+   "city": "Villanueva de la Cañada (Madrid)",
+   "coordinates": [
+    -3.95,
+    40.44
+   ],
+   "institutions": [
+    {
+     "name": "ESA — European Space Astronomy Centre (ESAC)",
+     "type": "institute",
+     "research": "Trung tâm khoa học của ESA: vận hành khoa học và lưu trữ dữ liệu các sứ mệnh thiên văn và hành tinh (XMM-Newton, Gaia, Euclid, JWST, JUICE, BepiColombo, Solar Orbiter…). Nghiên cứu năng lượng cao, thiên hà, sao, ngoại hành tinh, hành tinh và Mặt Trời; có chương trình thực tập và trainee.",
+     "url": "https://www.esa.int/About_Us/ESAC",
+     "coverage": "partial",
+     "structure": "Directorate of Science của ESA; nhà khoa học thuộc ESA Science Faculty và Research Fellow.",
+     "structureUrl": "https://cosmos.esa.int/web/science-faculty",
+     "scopeNote": "Chỉ gồm thành viên ESA Science Faculty ghi nơi làm việc là ESAC theo danh bạ (11/2026); không gồm kỹ sư và nhân sự vận hành khác.",
+     "units": [
+      {
+       "name": "ESA Science Faculty tại ESAC",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Directorate of Science, ESA",
+       "topics": "Thiên văn tia X, thiên hà và AGN, sao và hình thành sao, ngoại hành tinh, khoa học hành tinh, vật lý Mặt Trời, khoa học dữ liệu.",
+       "url": "https://cosmos.esa.int/web/science-faculty",
+       "researchers": {
+        "people": [
+         {
+          "name": "Bruno Altieri",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Nicolas Altobelli",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Catarina Alves de Oliveira",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Adrián Aranda Oliva",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Christophe Arviset",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Mike Ashman",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Deborah Baines",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Lucia Ballo",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Guillaume Belanger",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Ines Belgacem",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Mark Bentley",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Sebastien Besse",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Paula Betriu",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Rachana Bhatawdekar",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Stephan Birkmann",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Isabel Caballero Doménch",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Héctor Canovas",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Paolo Cappuccio",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Virginia Carcelen Aycart",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Alejandro Cardesín-Moinelo",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Daniela Coia",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Thomas Cornet",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Cian Crowley",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Patricia Cruz",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Umberto De Filippis",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Anik De Groof",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Ignacio de la Calle",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Miguel Doctor Yuste",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Amie-Louise Doherty",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Xavier Dupac",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Jacobo Ebrero Carrero",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Matthias Ehle",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Alfredo Escalante Lopez",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Javier Espinosa",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Jorge Fernandez Hernandez",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Pierre Ferruit",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Catherine Fischer",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Emilio Fraile Garcia",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Pedro García-Lario",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Panagiotis Gavras",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Bernhard Geiger",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Fabrizio Giordano",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Pablo Gómez",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Pedro Gomez-Cambronero Alvarez",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Emmanuel Grotheer",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Jose Hernandez",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Alexander Hutton",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Elena Jimenez Bailon",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Jari Kajava",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Markus Kissler-Patig",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Stavros Kotsiaros",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Peter Kretschmar",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Sandor Kruk",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Michael Küppers",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Alvaro Labiano Ortega",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Mireia Leon Dasi",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Tanya Lim",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Alvaro Llorente",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Marcos López-Caniego",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Jose López Miralles",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Joao Lousada",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Arnaud Mahieux",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Max Mahlke",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Julia Maia",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Pablo Marcos-Arenal",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Julia Marín-Yaseli de la Parra",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Patrick Martin",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Santa Martinez",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Juan Manuel Martin Fleitas",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Sarah Massalkhi",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Arnaud Masson",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Gabriele Matzeu",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Felix Meeker-Fuerst",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Luis Mendes",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Bruno Merín",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Helen Rose Middleton",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Simone Migliari",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Elsa Montagnon",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Alcione Mora",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Carlos Muñiz Solaz",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Francisco Ocaña",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Joana S. Oliveira",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Laurence O'Rourke",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Antonio Ortega Pérez",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Pedro Osuna",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Jose Vicente Perea-Calderon",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Ricardo Pérez Martínez",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Pablo Ramirez Moreta",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Mercedes Ramos-Lerate",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Tim Rawle",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Jan Reerink",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Lucie Riu",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Ricardo Rizzo",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Marina Rodríguez Baras",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Johannes Sahlmann",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Emilio Salazar Doñate",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Richard Saxton",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Arkadiusz Skorski",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Martin Stuhlinger",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "David Teyssier",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Laura Tomás",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Claire Vallat",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Ivan Valtchanov",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Roland Vavrek",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Eva Verdugo",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Foteini Vervelidou",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Andrew Walsh",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "David Williams",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Yannis Zouganelis",
+          "role": "Nhà khoa học ESA (thành viên Science Faculty)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Alice Borghese",
+          "role": "Nghiên cứu sau tiến sĩ (ESA Research Fellow)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Emma Esparza-Borges",
+          "role": "Nghiên cứu sau tiến sĩ (ESA Research Fellow)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Zsofi Igo",
+          "role": "Nghiên cứu sau tiến sĩ (ESA Research Fellow)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Jack Jenkins",
+          "role": "Nghiên cứu sau tiến sĩ (ESA Research Fellow)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Benjamin Man",
+          "role": "Nghiên cứu sau tiến sĩ (ESA Research Fellow)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Cyril Mergny",
+          "role": "Nghiên cứu sau tiến sĩ (ESA Research Fellow)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "David O'Ryan",
+          "role": "Nghiên cứu sau tiến sĩ (ESA Research Fellow)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Erwan Quintin",
+          "role": "Nghiên cứu sau tiến sĩ (ESA Research Fellow)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Rozenn Robidel",
+          "role": "Nghiên cứu sau tiến sĩ (ESA Research Fellow)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Giulia Roccetti",
+          "role": "Nghiên cứu sau tiến sĩ (ESA Research Fellow)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Laura Rodríguez García",
+          "role": "Nghiên cứu sau tiến sĩ (ESA Research Fellow)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Peter Stephenson",
+          "role": "Nghiên cứu sau tiến sĩ (ESA Research Fellow)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Paola Tiranti",
+          "role": "Nghiên cứu sau tiến sĩ (ESA Research Fellow)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Domenico Trotta",
+          "role": "Nghiên cứu sau tiến sĩ (ESA Research Fellow)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Nina Duchyňová",
+          "role": "Thực tập sinh (ESA Intern)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Hanna Golawska",
+          "role": "Thực tập sinh (ESA Intern)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "Nina Fleck",
+          "role": "Thực tập sinh sau đại học (ESA Graduate Trainee)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         },
+         {
+          "name": "David Natarajan",
+          "role": "Thực tập sinh sau đại học (ESA Graduate Trainee)",
+          "url": "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.cosmos.esa.int/web/space-science-faculty/members/research-fellows"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "granada",
+   "city": "Granada",
+   "coordinates": [
+    -3.6,
+    37.18
+   ],
+   "institutions": [
+    {
+     "name": "Universidad de Granada — Departamento de Física Teórica y del Cosmos",
+     "type": "university",
+     "research": "Vũ trụ học, thiên hà, vật lý thiên văn lý thuyết.",
+     "url": "https://www.ugr.es",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ugr.es",
+     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "Instituto de Astrofísica de Andalucía (IAA-CSIC)",
+     "type": "institute",
+     "research": "Hệ Mặt Trời và khí quyển hành tinh (thiết bị trên Solar Orbiter, ExoMars, JUICE), vật lý sao và ngoại hành tinh (CARMENES, PLATO), vật lý Mặt Trời, thiên văn vô tuyến và cấu trúc Ngân Hà (SKA, EHT, phụt khí tương đối tính), thiên hà và vũ trụ học (J-PAS, CALIFA); vận hành Đài thiên văn Sierra Nevada và tham gia Calar Alto.",
+     "url": "https://www.iaa.csic.es/",
+     "coverage": "leaders",
+     "structure": "Viện của CSIC, trung tâm Severo Ochoa; bốn khoa nghiên cứu (Hệ Mặt Trời; Vật lý sao; Thiên văn vô tuyến và cấu trúc Ngân Hà; Thiên văn ngoài thiên hà), đơn vị phát triển thiết bị (UDIT), trung tâm tính toán, các đài thiên văn Sierra Nevada (OSN) và Calar Alto (CAHA). Năm 2025 có 73 nhân sự biên chế, 69 postdoc và 51 NCS.",
+     "structureUrl": "https://www.iaa.csic.es/core/uploads/2026/09/report_iaa_2025.pdf",
+     "scopeNote": "Danh bạ IAA tải bằng JavaScript nên không đọc được (11/2026); chỉ ghi ban giám đốc và trưởng các khoa/đơn vị theo sơ đồ tổ chức trong Báo cáo thường niên 2025.",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IAA",
+       "topics": "—",
+       "url": "https://www.iaa.csic.es/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Olga Muñoz Gómez (giám đốc)",
+          "role": "Ban giám đốc",
+          "url": "https://www.iaa.csic.es/core/uploads/2026/09/report_iaa_2025.pdf"
+         },
+         {
+          "name": "Rainer Schödel (phó giám đốc khoa học)",
+          "role": "Ban giám đốc",
+          "url": "https://www.iaa.csic.es/core/uploads/2026/09/report_iaa_2025.pdf"
+         },
+         {
+          "name": "René Duffard (phó giám đốc công nghệ)",
+          "role": "Ban giám đốc",
+          "url": "https://www.iaa.csic.es/core/uploads/2026/09/report_iaa_2025.pdf"
+         },
+         {
+          "name": "Isabel Márquez (giám đốc khoa học dự án Severo Ochoa)",
+          "role": "Ban giám đốc",
+          "url": "https://www.iaa.csic.es/core/uploads/2026/09/report_iaa_2025.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iaa.csic.es/core/uploads/2026/09/report_iaa_2025.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      },
+      {
+       "name": "Các khoa nghiên cứu",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IAA",
+       "topics": "Hệ Mặt Trời; Vật lý sao; Thiên văn vô tuyến và cấu trúc Ngân Hà; Thiên văn ngoài thiên hà.",
+       "url": "https://www.iaa.csic.es/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Maya García Comas (Hệ Mặt Trời)",
+          "role": "Trưởng khoa",
+          "url": "https://www.iaa.csic.es/core/uploads/2026/09/report_iaa_2025.pdf"
+         },
+         {
+          "name": "Pedro J. Amado González (Vật lý sao)",
+          "role": "Trưởng khoa",
+          "url": "https://www.iaa.csic.es/core/uploads/2026/09/report_iaa_2025.pdf"
+         },
+         {
+          "name": "Iván Agudo Rodríguez (Thiên văn vô tuyến và cấu trúc Ngân Hà)",
+          "role": "Trưởng khoa",
+          "url": "https://www.iaa.csic.es/core/uploads/2026/09/report_iaa_2025.pdf"
+         },
+         {
+          "name": "Rubén García Benito (Thiên văn ngoài thiên hà)",
+          "role": "Trưởng khoa",
+          "url": "https://www.iaa.csic.es/core/uploads/2026/09/report_iaa_2025.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iaa.csic.es/core/uploads/2026/09/report_iaa_2025.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      },
+      {
+       "name": "Đơn vị thiết bị và đài thiên văn",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IAA",
+       "topics": "UDIT, Đài thiên văn Sierra Nevada, Calar Alto.",
+       "url": "https://www.iaa.csic.es/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Miguel Abril Martí (UDIT)",
+          "role": "Người phụ trách",
+          "url": "https://www.iaa.csic.es/core/uploads/2026/09/report_iaa_2025.pdf"
+         },
+         {
+          "name": "Pablo Santos-Sanz (Đài thiên văn Sierra Nevada)",
+          "role": "Người phụ trách",
+          "url": "https://www.iaa.csic.es/core/uploads/2026/09/report_iaa_2025.pdf"
+         },
+         {
+          "name": "Jesús Aceituno Castro (Calar Alto)",
+          "role": "Người phụ trách",
+          "url": "https://www.iaa.csic.es/core/uploads/2026/09/report_iaa_2025.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iaa.csic.es/core/uploads/2026/09/report_iaa_2025.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "laguna",
+   "city": "San Cristóbal de La Laguna (Tenerife)",
+   "coordinates": [
+    -16.32,
+    28.48
+   ],
+   "institutions": [
+    {
+     "name": "Universidad de La Laguna — Departamento de Astrofísica",
+     "type": "university",
+     "research": "Đào tạo và nghiên cứu thiên văn cùng IAC.",
+     "url": "https://www.ull.es",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ull.es",
+     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "Instituto de Astrofísica de Canarias (IAC)",
+     "type": "institute",
+     "research": "Vật lý Mặt Trời (EST, GREGOR), ngoại hành tinh và hệ hành tinh (ESPRESSO, CARMENES, PLATO), sao và môi trường giữa các sao, Ngân Hà và nhóm Địa phương, thiên hà và AGN, vũ trụ học và CMB (QUIJOTE), thiên văn năng lượng cao (CTAO, LST); vận hành Đài thiên văn Teide (Tenerife) và Roque de los Muchachos (La Palma), nơi đặt GTC 10,4 m.",
+     "url": "https://www.iac.es/",
+     "coverage": "partial",
+     "structure": "Consorcio công gồm Nhà nước Tây Ban Nha, chính quyền Canarias, Đại học La Laguna (ULL) và CSIC; trung tâm Severo Ochoa. Nhân sự nghiên cứu chia theo loại: nhà nghiên cứu biên chế IAC, nhà nghiên cứu gắn từ ULL/CSIC, postdoc, NCS, nhà nghiên cứu liên kết; nghiên cứu tổ chức theo các mảng (Mặt Trời; sao và môi trường giữa các sao; hệ hành tinh; thiên hà; vũ trụ học và hạt thiên văn).",
+     "structureUrl": "https://www.iac.es/en/science-and-technology/astrophysical-research/research-staff",
+     "scopeNote": "Danh bạ nhà nghiên cứu IAC có khoảng 22 trang nhưng không đọc tuần tự được (11/2026); danh sách ghép từ các trang danh bạ đọc được và đoạn trích danh bạ trong kết quả tìm kiếm, khoảng 2/3 số nhà nghiên cứu và NCS. Phân loại theo nhãn trong danh bạ IAC; không chia theo mảng nghiên cứu.",
+     "units": [
+      {
+       "name": "Ban giám đốc",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IAC",
+       "topics": "Mọi mảng nghiên cứu của IAC.",
+       "url": "https://www.iac.es/en/science-and-technology/astrophysical-research/research-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Eva Gloria Villaver Sobrino",
+          "role": "Ban giám đốc",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iac.es/en/about-us/list-of-personnel"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      },
+      {
+       "name": "Nhà nghiên cứu biên chế IAC (Profesor/Investigador/Científico Titular OPIS)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IAC",
+       "topics": "Mọi mảng nghiên cứu của IAC.",
+       "url": "https://www.iac.es/en/science-and-technology/astrophysical-research/research-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alexandre Vazdekis",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Almudena Prieto Escudero",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Andrés Asensio Ramos",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Antonio Jiménez Mancebo",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Carlos Allende Prieto",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Carlos Manuel Gutiérrez de la Cruz",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Carmen Gallart Gallart",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Casiana Muñoz Tuñón",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Claudio Dalla Vecchia",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Cristina Ramos Almeida",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Eduardo Lorenzo Martín Guerrero de Escalante",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Elena Khomenko Shchukina",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Enric Pallé Bago",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Garik Israelian",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Giuseppina Battaglia",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Hans Jörg Deeg",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Ignacio Alfonso Ferreras Páez",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Ignacio Martín Navarro",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Ignacio Trujillo Cabrera",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Javier Andrés Licandro Goldaracena",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Jesús Falcón Barroso",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Johan Hendrik Knapen Koelstra",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Jonay Isaí González Hernández",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Jorge Casares Velázquez",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Jorge Francisco Sánchez Almeida",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Jorge Martín Camalich",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "José Alberto Rubiño Martín",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "José Alfonso López Aguerri",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Juan Antonio Belmonte Avilés",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Manuel Ángel Pérez Torres",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Marc Huertas-Portocarrero Company",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Martín López Corredoira",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Michael Andrew Beasley",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Mónica Luisa Vázquez Acosta",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Nicolas Cédric Lodieu",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Pere Lluís Pallé Manzano",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Tariq Shahbaz",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Teodoro Muñoz Darias",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Víctor Javier Sánchez Béjar",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Íñigo Arregui Uribe-Echevarría",
+          "role": "Nhà nghiên cứu biên chế IAC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iac.es/en/about-us/list-of-personnel"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      },
+      {
+       "name": "Nhà nghiên cứu cao cấp theo hợp đồng (Investigador Distinguido, plantilla)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IAC",
+       "topics": "Mọi mảng nghiên cứu của IAC.",
+       "url": "https://www.iac.es/en/science-and-technology/astrophysical-research/research-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Evanthia Hatziminaoglou",
+          "role": "Nhà nghiên cứu cao cấp theo hợp đồng",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Jeffrey Richard Kuhn",
+          "role": "Nhà nghiên cứu cao cấp theo hợp đồng",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Julia de León Cruz",
+          "role": "Nhà nghiên cứu cao cấp theo hợp đồng",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iac.es/en/about-us/list-of-personnel"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      },
+      {
+       "name": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC (adscritos)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IAC",
+       "topics": "Mọi mảng nghiên cứu của IAC.",
+       "url": "https://www.iac.es/en/science-and-technology/astrophysical-research/research-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adriana de Lorenzo-Cáceres Rodríguez",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Alejandro Suárez Mascareño",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Antonio Aparicio Juan",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Arianna Di Cintio",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Artemio Herrero Davo",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Arturo Manchado Torres",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Carlos Cristo Quintero Noda",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Carlos Lázaro Hernando",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Christopher Brook",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "César Esteban López",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Emma Fernández Alvar",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Evencio Mediavilla Gradolph",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Francisco Shu Kitaura Joyanes",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Ginevra Favole",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Hannu Parviainen",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Ignacio González Martínez-Pais",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Ismael Pérez Fournon",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Jairo Méndez Abreu",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Javier Trujillo Bueno",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Jorge Cepa Nogué",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Josefa Becerra González",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "José Antonio Acosta Pulido",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Manuel Collados Vera",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Michael Yousef Abdul Masih",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Mireia Nievas Rosillo",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Pablo Rodríguez Gil",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Paul Beck",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Rafael Rebolo López",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Ramón García López",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Sara Rodríguez Berlanas",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Yuri Cavecchi",
+          "role": "Nhà nghiên cứu gắn với IAC từ ĐH La Laguna và CSIC",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iac.es/en/about-us/list-of-personnel"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      },
+      {
+       "name": "PD (gồm Ramón y Cajal, Juan de la Cierva)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IAC",
+       "topics": "Mọi mảng nghiên cứu của IAC.",
+       "url": "https://www.iac.es/en/science-and-technology/astrophysical-research/research-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Alejandra Aguirre Santaella",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Alessandro Fasano",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Alice Mori",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Alicia López Oramas",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Ana Contreras Santos",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Ana Escorza Santos",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Anamaría Navarro Noguera",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Anelise Audibert Allegretti",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Anna Barbara de Andrade Queiroz",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Anna Ferré Mateu",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Carlos Humberto Domínguez-Tagle Paredes",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Chengzi Jiang",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Christoph Alexander Kuckein",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Christopher Eckner",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Daniel Mata Sánchez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Edgar Samuel Carlín Ramírez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Eri Tatsumi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Eric Michael Maclennan",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Ernest Alsina Ballester",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Eva Durán Camacho",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Frédéric Nicolas David Poidevin",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Gaia Lacedelli",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Gaston Javier Escobar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Gloria Canocchi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Gonzalo Holgado Alijo",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Guangwen Chen",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Hirdesh Kumar",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Javier de Miguel Hernández",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Jenny Alejandra González Jara",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Jorge García Rojas",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "José Manuel Pérez Martínez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Juan Carlos Trelles Arjona",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Judith Marie Korth",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Julia Anneli Martikainen",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Malgorzata Siudek",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Marina Bianchin",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Maruska Zerjal",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "María José Benito Castaño",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Montserrat Armas Padilla",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Natalia Arteaga Marrero",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Nikola Vitas",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Pedro Alonso Palicio",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Sara Esteban Pozuelo",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Sara Vitali",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Susana Iglesias Groth",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Tanausú del Pino Alemán",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Tania Eleonore Marie Le Pivert-Jolivet",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Thomas Masseron",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Tobías Felipe García",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iac.es/en/about-us/list-of-personnel"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      },
+      {
+       "name": "NCS (hợp đồng tiền tiến sĩ)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IAC",
+       "topics": "Mọi mảng nghiên cứu của IAC.",
+       "url": "https://www.iac.es/en/science-and-technology/astrophysical-research/research-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Adrián Sánchez Chaves",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Alba Casasbuenas Corral",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Alba Crespo Pérez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Alexa Friederich Hidalgo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Alicia Rivero Batista",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Ana Rita Rebelo de Almeida",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Andrea Ruiz del Pozo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Atanas Konstantinov Stefanov",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Dafne Martín Domínguez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Daniel Galán Diéguez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Eduardo Albuquerque Hartmann",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Elena Vanetti",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Enzo Agustín Saavedra",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Eva Sola Viladesau",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Gareb Enoc Fernández Rodríguez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "George Pantelimon Prodan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Ignacio Ruiz Cejudo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Jorge Manuel Sarrato Alós",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Kumar Aryan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Le Minh Ngoc",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Luis Barrios Jiménez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Maialen Orte García",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Manuel Sánchez Benavente",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Mar Pérez Sar",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Marina Madeline Dunn",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Matías Koll Pistarini",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Nafise Sedighi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Sara Herminia Navarro Umpiérrez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Sara Muñoz Torres",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Sergio Guerra Arencibia",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Teresa Huertas Roldán",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Tora Therese Hoeiland Arnesen",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Utsav Bose",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Valentina Shadi Fontirroig Rojas",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Zahra Sharbaf",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Ángela María Arriero López",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Íñigo Juanikorena Berasategi",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iac.es/en/about-us/list-of-personnel"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      },
+      {
+       "name": "Nhà nghiên cứu liên kết (GTC, ING, INAF...)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IAC",
+       "topics": "Mọi mảng nghiên cứu của IAC.",
+       "url": "https://www.iac.es/en/science-and-technology/astrophysical-research/research-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Akihiko Fukui",
+          "role": "Nhà nghiên cứu liên kết",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Antonio Luis Cabrera Lavers",
+          "role": "Nhà nghiên cứu liên kết",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Carmen Pilar Padilla Torres",
+          "role": "Nhà nghiên cứu liên kết",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Cecilia Fariña",
+          "role": "Nhà nghiên cứu liên kết",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Daniel Reverte Paya",
+          "role": "Nhà nghiên cứu liên kết",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Gabriel Gómez Velarde",
+          "role": "Nhà nghiên cứu liên kết",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Gianluca Lombardi",
+          "role": "Nhà nghiên cứu liên kết",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Lilian Fátima Domínguez Palmero",
+          "role": "Nhà nghiên cứu liên kết",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Lucio Crivellari",
+          "role": "Nhà nghiên cứu liên kết",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Matteo Monelli",
+          "role": "Nhà nghiên cứu liên kết",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Nieves Dolores Castro Rodríguez",
+          "role": "Nhà nghiên cứu liên kết",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Norio Narita",
+          "role": "Nhà nghiên cứu liên kết",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Sara González Pérez",
+          "role": "Nhà nghiên cứu liên kết",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Sebastián Francisco Sánchez Sánchez",
+          "role": "Nhà nghiên cứu liên kết",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Yeisson Fabián Martínez Osorio",
+          "role": "Nhà nghiên cứu liên kết",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iac.es/en/about-us/list-of-personnel"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      },
+      {
+       "name": "Cộng tác viên / ad honorem",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IAC",
+       "topics": "Mọi mảng nghiên cứu của IAC.",
+       "url": "https://www.iac.es/en/science-and-technology/astrophysical-research/research-staff",
+       "researchers": {
+        "people": [
+         {
+          "name": "Antonio Eff-Darwich",
+          "role": "Cộng tác viên / ad honorem",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         },
+         {
+          "name": "Daniel Lennon",
+          "role": "Cộng tác viên / ad honorem",
+          "url": "https://www.iac.es/en/about-us/list-of-personnel"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.iac.es/en/about-us/list-of-personnel"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "barcelona",
+   "city": "Barcelona (Bellaterra)",
+   "coordinates": [
+    2.11,
+    41.5
+   ],
+   "institutions": [
+    {
+     "name": "Institut d'Estudis Espacials de Catalunya (IEEC)",
+     "type": "institute",
+     "research": "Viện nghiên cứu không gian Catalonia: vũ trụ học, sao, ngoại hành tinh, thiết bị và vệ tinh nhỏ; điều hành đài Montsec.",
+     "url": "https://www.ieec.cat/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ieec.cat/",
+     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "Institut de Física d'Altes Energies (IFAE)",
+     "type": "institute",
+     "research": "Vật lý thiên văn hạt và vũ trụ học: MAGIC, CTAO, DES, Euclid, PAU Survey.",
+     "url": "https://www.ifae.es/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ifae.es/",
+     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "Universitat Politècnica de Catalunya — Grup d'Astronomia i Astrofísica",
+     "type": "university",
+     "research": "Sao lùn trắng, thiên văn tính toán, Gaia.",
+     "url": "https://www.upc.edu",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.upc.edu",
+     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "Institut de Ciències del Cosmos, Universitat de Barcelona (ICCUB)",
+     "type": "institute",
+     "research": "Gaia và thiên văn đo vị trí, cấu trúc và tiến hóa Ngân Hà, sao và hình thành sao, thiên văn năng lượng cao (hệ nhị phân tia gamma, microquasar), sự kiện thoáng qua, thời tiết không gian, vũ trụ học (cấu trúc lớn, DESI, Euclid), sóng hấp dẫn (Virgo); cùng vật lý hạt và hạt nhân.",
+     "url": "https://icc.ub.edu/",
+     "coverage": "partial",
+     "structure": "Viện nghiên cứu của Đại học Barcelona (đơn vị María de Maeztu), gắn với Khoa Vật lý lượng tử và Vật lý thiên văn (FQA; các phân ban Astronomia i Astrofísica, Partícules i Gravitació, Física Atòmica i Nuclear) và thành viên IEEC. Giám đốc: Domènec Espriu.",
+     "structureUrl": "https://www.ub.edu/portal/web/dp-fquanticaastrofisica/seccions-departamentals",
+     "scopeNote": "Lấy từ danh sách nhân sự Khoa FQA trên GREC (11/2026), chỉ giữ người thuộc phân ban Thiên văn – vật lý thiên văn và vũ trụ học theo chuyên môn đã biết; danh sách không ghi phân ban nên có thể sót hoặc lẫn. Không gồm vật lý hạt, hạt nhân và lý thuyết dây.",
+     "units": [
+      {
+       "name": "Thiên văn, vật lý thiên văn và vũ trụ học (FQA – ICCUB)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ICCUB",
+       "topics": "Gaia (DPAC), động lực học Ngân Hà, hình thành sao, thiên văn tia gamma và nguồn nhị phân, sự kiện thoáng qua, thời tiết không gian, vũ trụ học và cấu trúc lớn.",
+       "url": "https://icc.ub.edu/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Francesc Xavier Luri Carrascoso",
+          "role": "Giáo sư",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Marc Ribó Gomis",
+          "role": "Giáo sư",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "José María Solanes Majua",
+          "role": "Giáo sư",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Maria Teresa Antoja Castelltort",
+          "role": "Giảng viên / phó giáo sư",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Maria dels Àngels Aran Sensat",
+          "role": "Giảng viên / phó giáo sư",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Nadejda Blagorodnova Mujortova",
+          "role": "Giảng viên / phó giáo sư",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Pol Bordas Coma",
+          "role": "Giảng viên / phó giáo sư",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Valentí Bosch i Ramon",
+          "role": "Giảng viên / phó giáo sư",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Gemma Busquet Rico",
+          "role": "Giảng viên / phó giáo sư",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Francesca Figueras Siñol",
+          "role": "Giảng viên / phó giáo sư",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Chervin Laporte",
+          "role": "Giảng viên / phó giáo sư",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Alberto Manrique Oliva",
+          "role": "Giảng viên / phó giáo sư",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Mercè Romero Gómez",
+          "role": "Giảng viên / phó giáo sư",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Alessio Notari",
+          "role": "Giảng viên / phó giáo sư",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Friedrich Anders",
+          "role": "Nhà nghiên cứu theo chương trình (Ramón y Cajal, Beatriu de Pinós, ICREA...)",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Ruxandra Bondarescu",
+          "role": "Nhà nghiên cứu theo chương trình (Ramón y Cajal, Beatriu de Pinós, ICREA...)",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Héctor Gil Marín",
+          "role": "Nhà nghiên cứu theo chương trình (Ramón y Cajal, Beatriu de Pinós, ICREA...)",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Sara Rastello",
+          "role": "Nhà nghiên cứu theo chương trình (Ramón y Cajal, Beatriu de Pinós, ICREA...)",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Jordi Portell de Mora",
+          "role": "Nhà nghiên cứu Gaia / giảng viên bán thời gian",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "José Manuel Carrasco Martínez",
+          "role": "Nhà nghiên cứu Gaia / giảng viên bán thời gian",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Salvador José Ribas Rubio",
+          "role": "Nhà nghiên cứu Gaia / giảng viên bán thời gian",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Adrià Gómez Valent",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Mohammad Ali Gorji",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Hugo Tranin",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Josep Maria Paredes Poy",
+          "role": "Danh dự (emeritus)",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Eduardo Salvador Solé",
+          "role": "Danh dự (emeritus)",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         },
+         {
+          "name": "Jorge Núñez de Murga",
+          "role": "Danh dự (emeritus)",
+          "url": "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://webgrec.ub.edu/webpages/000004/ang/indexos/departaments/5757100.html"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institut de Ciències de l'Espai (ICE-CSIC)",
+     "type": "institute",
+     "research": "Vũ trụ học và khảo sát thiên hà (DES, PAU, Euclid, DESI), AGN và tiến hóa thiên hà, siêu tân tinh và sự kiện thoáng qua, sao neutron và pulsar, sóng hấp dẫn (LISA), sao – hành tinh – thiên thạch, khoa học Trái Đất từ vũ trụ; phát triển thiết bị không gian.",
+     "url": "https://ice.csic.es/",
+     "coverage": "partial",
+     "structure": "Viện của CSIC, liên kết với IEEC; đơn vị María de Maeztu; khoảng 7 nhóm nghiên cứu (vũ trụ học quan sát và lý thuyết; AGN và thiên hà; sao, hành tinh và thiên thạch; sao neutron; sóng hấp dẫn; môi trường giữa các sao; khoa học Trái Đất).",
+     "structureUrl": "https://ice.csic.es/about-us/organisation",
+     "scopeNote": "Chỉ gồm bộ phận khảo sát thiên hà – vũ trụ học (nhóm Large-scale galaxy surveys, AGN and Galaxy Evolution, SN and transients) theo bài trình bày BCN-MAD của ICE (2025); danh bạ ICE đầy đủ không đọc được. Nhân sự kỹ thuật được ghi vì làm thiết bị khảo sát.",
+     "units": [
+      {
+       "name": "Khảo sát thiên hà, AGN và sự kiện thoáng qua",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ICE",
+       "topics": "DES Y6, PAU Survey, Euclid, cấu trúc lớn và thấu kính yếu, mô phỏng, siêu tân tinh loại II/Ia cho vũ trụ học, lỗ đen khối lượng trung bình, ánh sáng nội cụm.",
+       "url": "https://ice.csic.es/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Francisco Castander",
+          "role": "Nhà nghiên cứu biên chế",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Martin Crocce",
+          "role": "Nhà nghiên cứu biên chế",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Pablo Fosalba",
+          "role": "Nhà nghiên cứu biên chế",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Lluís Galbany",
+          "role": "Nhà nghiên cứu biên chế",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Mar Mezcua",
+          "role": "Nhà nghiên cứu biên chế",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Mireia Montes",
+          "role": "Nhà nghiên cứu biên chế",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Isaac Tutusaus",
+          "role": "Nhà nghiên cứu biên chế",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Alex Alarcon",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Sylvain Gouyou Beauchamps",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Claudia Gutiérrez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Maria Kopsacheili",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Li-Wen Liao",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Gabriele Parimbelli",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Slađana Radinović",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Sujatha Ramakrishnan",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Santiago Serrano",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Alaa Alburai",
+          "role": "Nghiên cứu sinh",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Marc Alemany",
+          "role": "Nghiên cứu sinh",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Zahra Baghkani",
+          "role": "Nghiên cứu sinh",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Gisela Camacho",
+          "role": "Nghiên cứu sinh",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "José María Coloma",
+          "role": "Nghiên cứu sinh",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Dane Cross",
+          "role": "Nghiên cứu sinh",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Alejandro Eróstegui",
+          "role": "Nghiên cứu sinh",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Giousè Gambardella",
+          "role": "Nghiên cứu sinh",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Maider González",
+          "role": "Nghiên cứu sinh",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Cristina Jiménez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Hao-Yu Miao",
+          "role": "Nghiên cứu sinh",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Cristian Nery Viglione",
+          "role": "Nghiên cứu sinh",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Kim Phan",
+          "role": "Nghiên cứu sinh",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Víctor Rodríguez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Julen Untzaga",
+          "role": "Nghiên cứu sinh",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Ricard Casas",
+          "role": "Kỹ sư",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Axel Verderi",
+          "role": "Kỹ sư",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Álvaro Montoro",
+          "role": "Kỹ sư",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         },
+         {
+          "name": "Alex Tomás",
+          "role": "Kỹ sư",
+          "url": "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://agenda.ciemat.es/event/4988/attachments/4479/7175/BCN-MAD_ICE.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "santander",
+   "city": "Santander",
+   "coordinates": [
+    -3.8,
+    43.46
+   ],
+   "institutions": [
+    {
+     "name": "Instituto de Física de Cantabria (IFCA, CSIC – Universidad de Cantabria)",
+     "type": "institute",
+     "research": "Vũ trụ học quan sát và bức xạ nền vi sóng (Planck, QUIJOTE, LiteBIRD), thấu kính hấp dẫn và vật chất tối, sứ mệnh ARRAKIHS (thiên hà độ sáng bề mặt thấp), thiên hà và AGN (tia X, Athena/NewAthena), cùng vật lý hạt, tính toán tiên tiến và khí tượng.",
+     "url": "https://ifca.unican.es/",
+     "coverage": "partial",
+     "structure": "Viện hỗn hợp CSIC – Đại học Cantabria; các nhóm Galaxies and AGNs, Observational Cosmology and Instrumentation, Particle Physics, Advanced Computing, Nonlinear Dynamics, Meteorology and Data Mining.",
+     "structureUrl": "https://ifca.unican.es/en-us",
+     "scopeNote": "Đủ nhóm Vũ trụ học quan sát và thiết bị theo trang People của nhóm (11/2026); nhóm Thiên hà và AGN chưa có danh sách thành viên đọc được.",
+     "units": [
+      {
+       "name": "Observational Cosmology and Instrumentation",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "IFCA",
+       "topics": "CMB (Planck, QUIJOTE, LiteBIRD), dị hướng và phi Gauss, nguồn điểm và cụm thiên hà, thấu kính hấp dẫn và vi thấu kính gần caustic, ARRAKIHS, tìm vật chất tối (DAMIC-M), thiết bị vi sóng.",
+       "url": "https://ifca-cosmology.github.io",
+       "researchers": {
+        "people": [
+         {
+          "name": "Enrique Martínez-González",
+          "role": "Trưởng nhóm",
+          "url": "https://www.csic.es/en/investigation/research-groups/observational-cosmology-and-instrumentation"
+         },
+         {
+          "name": "Rafael Guzmán",
+          "role": "PI sứ mệnh ARRAKIHS",
+          "url": "https://ifca-cosmology.github.io/collabs"
+         },
+         {
+          "name": "Belén Barreiro",
+          "role": "Nhà nghiên cứu biên chế",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "José Luis Bernal",
+          "role": "Nhà nghiên cứu biên chế",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Francisco Javier Casas",
+          "role": "Nhà nghiên cứu biên chế",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Marcos Cruz",
+          "role": "Nhà nghiên cứu biên chế",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "José María Diego",
+          "role": "Nhà nghiên cứu biên chế",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Diego Herranz",
+          "role": "Nhà nghiên cứu biên chế",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Bradley J. Kavanagh",
+          "role": "Nhà nghiên cứu biên chế",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Mathieu Remazeilles",
+          "role": "Nhà nghiên cứu biên chế",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Patricio Vielva",
+          "role": "Nhà nghiên cứu biên chế",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Ana Acebrón",
+          "role": "Nhà nghiên cứu tenure-track",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Helena Domínguez Sánchez",
+          "role": "Nhà nghiên cứu tenure-track",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Alejandro Camazón Pinilla",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Laura Castelló",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Md Ishaque Khan",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Sung Kei (Keith) Li",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Francesca Scarcella",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Jyothis Chandran",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Matteo Longo Minnolo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Sefa Pamuk",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Abram Pérez Herrero",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Keerthana Ramesh",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Miguel Ruiz-Granda",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Dheeraj Vittal Shenoy",
+          "role": "Nghiên cứu sinh",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Sandra Carcedo Estefanía",
+          "role": "Nhân viên hỗ trợ",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Biuse Casaponsa",
+          "role": "Nhân viên hỗ trợ",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Airam Marcos-Caballero",
+          "role": "Nhân viên hỗ trợ",
+          "url": "https://ifca-cosmology.github.io/people"
+         },
+         {
+          "name": "Juan Villafañe",
+          "role": "Nhân viên hỗ trợ",
+          "url": "https://ifca-cosmology.github.io/people"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://ifca-cosmology.github.io/people"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "lapalma",
+   "city": "La Palma (Breña Baja)",
+   "coordinates": [
+    -17.77,
+    28.63
+   ],
+   "institutions": [
+    {
+     "name": "Isaac Newton Group of Telescopes (ING)",
+     "type": "observatory",
+     "research": "Vận hành Kính William Herschel 4,2 m (máy quang phổ WEAVE, HARPS3) và Kính Isaac Newton 2,5 m tại Đài thiên văn Roque de los Muchachos; nghiên cứu của nhân viên gồm chuẩn tinh, ngoại hành tinh, siêu tân tinh, thiên hà, sao.",
+     "url": "https://www.ing.iac.es/",
+     "coverage": "full",
+     "structure": "Tổ chức quốc tế do Anh (STFC), Hà Lan (NWO) và Tây Ban Nha (IAC) đồng vận hành; nhóm thiên văn (Astronomy group) gồm nhà thiên văn hỗ trợ quan sát, quan sát viên, kỹ sư; cùng sinh viên và khách nghiên cứu.",
+     "structureUrl": "https://www.ing.iac.es/astronomy/science/staff/index.html",
+     "scopeNote": "Đủ nhóm thiên văn của ING theo trang \"Research Staff and Their Interests\" (cập nhật 12/11/2026), gồm nhân viên, sinh viên và khách nghiên cứu; không gồm bộ phận kỹ thuật và hành chính khác.",
+     "units": [
+      {
+       "name": "Astronomy group",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "ING",
+       "topics": "Hỗ trợ quan sát WHT/INT, WEAVE, HARPS3; chuẩn tinh hấp thụ vạch rộng, ngoại hành tinh, siêu tân tinh, sự kiện thoáng qua, tiến hóa thiên hà, khí quyển sao.",
+       "url": "https://www.ing.iac.es/astronomy/science/staff/index.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Chris Benn",
+          "role": "Trưởng nhóm thiên văn",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Lilian Domínguez",
+          "role": "Nhà thiên văn hỗ trợ quan sát / quan sát viên",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Cecilia Fariña",
+          "role": "Nhà thiên văn hỗ trợ quan sát / quan sát viên",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Nada Ihanec",
+          "role": "Nhà thiên văn hỗ trợ quan sát / quan sát viên",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Eduardo Mantero",
+          "role": "Nhà thiên văn hỗ trợ quan sát / quan sát viên",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Yeisson Osorio",
+          "role": "Nhà thiên văn hỗ trợ quan sát / quan sát viên",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Saskia Schlagenhauf",
+          "role": "Nhà thiên văn hỗ trợ quan sát / quan sát viên",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "José Norberto González",
+          "role": "Trợ lý hỗ trợ quan sát",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Florencia Jiménez (đang nghỉ)",
+          "role": "Trợ lý hỗ trợ quan sát",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Alberto Madrigal",
+          "role": "Trợ lý hỗ trợ quan sát",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Lara Monteagudo",
+          "role": "Trợ lý hỗ trợ quan sát",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Viktoria Pinter",
+          "role": "Trợ lý hỗ trợ quan sát",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Fiona Riddick (đang nghỉ)",
+          "role": "Trợ lý hỗ trợ quan sát",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Judith Santos",
+          "role": "Trợ lý hỗ trợ quan sát",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Emanuel Gafton",
+          "role": "Kỹ sư và nhân viên khoa học khác",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Emilie Lhomé (đang nghỉ)",
+          "role": "Kỹ sư và nhân viên khoa học khác",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Javier Méndez",
+          "role": "Kỹ sư và nhân viên khoa học khác",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Neil O'Mahony",
+          "role": "Kỹ sư và nhân viên khoa học khác",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Jure Skvarč",
+          "role": "Kỹ sư và nhân viên khoa học khác",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Nicholas Janssen",
+          "role": "Kỹ sư và nhân viên khoa học khác",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Zhe Shuen Lee",
+          "role": "Sinh viên",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Lucia Juliá Maroto",
+          "role": "Sinh viên",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "José Daniel Marrero Falcón",
+          "role": "Sinh viên",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Jamie McAteer",
+          "role": "Sinh viên",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Victor Pascual Pedrosa",
+          "role": "Sinh viên",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Hannah Robinson",
+          "role": "Sinh viên",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Leticia Ferrero",
+          "role": "Khách nghiên cứu",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Luciano García",
+          "role": "Khách nghiên cứu",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Bridget Kabugho",
+          "role": "Khách nghiên cứu",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Martina Tapia Reina",
+          "role": "Khách nghiên cứu",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Marc Balcells",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         },
+         {
+          "name": "Ian Skillen",
+          "role": "Danh dự (emeritus)",
+          "url": "https://www.ing.iac.es/astronomy/science/staff/index.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.ing.iac.es/astronomy/science/staff/index.html"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "madrid",
+   "city": "Madrid",
+   "coordinates": [
+    -3.7,
+    40.42
+   ],
+   "institutions": [
+    {
+     "name": "Instituto de Física Teórica (IFT UAM-CSIC)",
+     "type": "institute",
+     "research": "Vũ trụ học lý thuyết, vật chất tối, sóng hấp dẫn, vật lý hạt thiên văn.",
+     "url": "https://www.ift.uam-csic.es/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ift.uam-csic.es/",
+     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "CIEMAT — Departamento de Investigación Básica (Física de Astropartículas)",
+     "type": "institute",
+     "research": "Vật lý thiên văn hạt: CTAO, MAGIC, AMS-02, DES/DESI, vật chất tối.",
+     "url": "https://www.ciemat.es/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.ciemat.es/",
+     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "Universidad Autónoma de Madrid — Departamento de Física Teórica",
+     "type": "university",
+     "research": "Vũ trụ học, thiên hà, vật lý thiên văn.",
+     "url": "https://www.uam.es",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.uam.es",
+     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "Centro de Astrobiología (CAB, CSIC-INTA)",
+     "type": "institute",
+     "research": "Thiên hà và AGN (JWST MIRI/NIRSpec, ELT HARMONI), sao khối lượng lớn, hành tinh học và khả năng sống, thiết bị không gian; cùng các khoa sinh học tiến hóa và địa hóa. Đặt tại campus ESAC (Villanueva de la Cañada) và Torrejón de Ardoz.",
+     "url": "https://cab.inta-csic.es/",
+     "coverage": "partial",
+     "structure": "Trung tâm hỗn hợp CSIC–INTA; các khoa Vật lý thiên văn, Hành tinh học và khả năng sống, Thiết bị tiên tiến, Tiến hóa phân tử. Trưởng khoa Vật lý thiên văn: J. Miguel Mas-Hesse.",
+     "structureUrl": "https://cab.inta-csic.es/en/personal/mas-hesse-j-miguel/",
+     "scopeNote": "Chỉ gồm nhóm Hình thành và tiến hóa thiên hà của khoa Vật lý thiên văn theo trang nhóm (11/2026); danh sách nhân sự CAB đầy đủ không đọc được.",
+     "units": [
+      {
+       "name": "Galaxy Formation and Evolution Group (khoa Vật lý thiên văn)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "CAB",
+       "topics": "Thiên hà ở mọi thời kỳ vũ trụ, sao – khí giữa các sao – lỗ đen siêu nặng, JWST (MIRI, NIRSpec), ELT HARMONI.",
+       "url": "https://cab.inta-csic.es/en/?p=31940",
+       "researchers": {
+        "people": [
+         {
+          "name": "J. Miguel Mas-Hesse",
+          "role": "Trưởng khoa Vật lý thiên văn",
+          "url": "https://cab.inta-csic.es/en/personal/mas-hesse-j-miguel/"
+         },
+         {
+          "name": "Almudena Alonso Herrero",
+          "role": "Nhà nghiên cứu cao cấp",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Bruno Rodríguez del Pino",
+          "role": "Nhà nghiên cứu cao cấp",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Giovanni Miniutti",
+          "role": "Nhà nghiên cứu cao cấp",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Irene Shivaei",
+          "role": "Nhà nghiên cứu cao cấp",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Javier Álvarez Márquez",
+          "role": "Nhà nghiên cứu cao cấp",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Luis Colina Robledo",
+          "role": "Nhà nghiên cứu cao cấp",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Michele Perna",
+          "role": "Nhà nghiên cứu cao cấp",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Miguel Cerviño",
+          "role": "Nhà nghiên cứu cao cấp",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Montserrat Villar Martín",
+          "role": "Nhà nghiên cứu cao cấp",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Pablo G. Pérez González",
+          "role": "Nhà nghiên cứu cao cấp",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Santiago Arribas Mocoroa",
+          "role": "Nhà nghiên cứu cao cấp",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Ismael García Bernete",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Ivanna Langan",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Laura Hermosa Muñoz",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Luca Costantin",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Mahmoud Hamed",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Margherita Giustini",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Marianna Annunziatella",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Carlota Prieto Jiménez",
+          "role": "NCS / thạc sĩ",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Carmen Blanco Prieto",
+          "role": "NCS / thạc sĩ",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         },
+         {
+          "name": "Leonor Arriscado",
+          "role": "NCS / thạc sĩ",
+          "url": "https://cab-astro-galaxies.github.io/people.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://cab-astro-galaxies.github.io/people.html"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Universidad Complutense de Madrid (UCM) — Khoa Vật lý Trái Đất và Vật lý thiên văn, nhóm GUAIX",
+     "type": "university",
+     "research": "Thiên hà hình thành sao ở vũ trụ gần và xa, quần thể sao, tiến hóa thiên hà, thiết bị thiên văn (MEGARA trên GTC, EMIR, ô nhiễm ánh sáng); thuộc IPARCOS-UCM.",
+     "url": "https://guaix.ucm.es/",
+     "coverage": "partial",
+     "structure": "Nhóm GUAIX (Extragalactic Astrophysics and Astronomical Instrumentation) thuộc Khoa Física de la Tierra y Astrofísica, thành viên viện IPARCOS-UCM.",
+     "structureUrl": "https://guaix.ucm.es/about-us",
+     "scopeNote": "Chỉ gồm nhóm GUAIX theo trang thành viên (11/2026); các nhóm thiên văn khác của khoa (sao, vật lý Mặt Trời, khí quyển...) chưa có.",
+     "units": [
+      {
+       "name": "GUAIX — Vật lý thiên văn ngoài thiên hà và thiết bị",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UCM",
+       "topics": "Thiên hà hình thành sao, quần thể sao, phổ trường tích phân MEGARA, thiết bị cho GTC, ô nhiễm ánh sáng.",
+       "url": "https://guaix.ucm.es/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Jesús Gallego Maestro",
+          "role": "Điều phối nhóm GUAIX",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Nicolás Cardiel López",
+          "role": "Giáo sư / giảng viên",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Armando Gil de Paz",
+          "role": "Giáo sư / giảng viên",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "África Castillo Morales",
+          "role": "Giáo sư / giảng viên",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Patricia Sánchez-Blázquez",
+          "role": "Giáo sư / giảng viên",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Mariángeles Gómez Flechoso",
+          "role": "Giáo sư / giảng viên",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Sergio Pascual Ramírez",
+          "role": "Giáo sư / giảng viên",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Cristina Catalán Torrecilla",
+          "role": "Giáo sư / giảng viên",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Maritza Lara-López",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Shane O'Sullivan",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Enrica Bellocchi",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Francisco Miguel Montenegro Montes",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Mario Chamorro-Cazorla",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Ángela García Argumánez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Sunil Malik",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Fumihiro Naokawa",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Luis Enrique Garduño",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Beatriz Callejas Córdoba",
+          "role": "Nghiên cứu sinh",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "María Delgado Mancheño",
+          "role": "Nghiên cứu sinh",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "David Alonso López",
+          "role": "Nghiên cứu sinh",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Paula Macías Pardo",
+          "role": "Nghiên cứu sinh",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Asier Lambarri Martínez",
+          "role": "Nghiên cứu sinh",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Sergio García Moreno",
+          "role": "Nghiên cứu sinh",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Juba Barrios Ortiz",
+          "role": "Nghiên cứu sinh",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "María Chillarón Víctor",
+          "role": "Nghiên cứu sinh",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Guillermo Valé Arteaga",
+          "role": "Nghiên cứu sinh",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Andrés Beamuz Mingote",
+          "role": "Nghiên cứu sinh",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Marina Martín Puebla",
+          "role": "Nghiên cứu sinh",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Celia Merino",
+          "role": "Nghiên cứu sinh",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Hamed Zare",
+          "role": "Nghiên cứu sinh",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Laura Medina",
+          "role": "Nghiên cứu sinh",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Eugenio Grande",
+          "role": "Nghiên cứu sinh",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Raúl Pérez-Parras",
+          "role": "Nghiên cứu sinh",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Pablo Álvarez Martín",
+          "role": "Nghiên cứu sinh",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Noelia Grande Zafrilla",
+          "role": "Nhà nghiên cứu / kỹ thuật viên",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Rafael González Fuentetaja",
+          "role": "Nhà nghiên cứu / kỹ thuật viên",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Jaime Zamorano Calvo",
+          "role": "Cộng tác viên danh dự",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Javier Gorgas García",
+          "role": "Cộng tác viên danh dự",
+          "url": "https://guaix.ucm.es/?p=5"
+         },
+         {
+          "name": "Santi Roca Fàbrega",
+          "role": "Cộng tác viên danh dự",
+          "url": "https://guaix.ucm.es/?p=5"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://guaix.ucm.es/?p=5"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "valencia",
+   "city": "Valencia (Burjassot / Paterna)",
+   "coordinates": [
+    -0.38,
+    39.47
+   ],
+   "institutions": [
+    {
+     "name": "Universitat de València — Khoa Thiên văn và Vật lý thiên văn (DAA) và Đài thiên văn UV",
+     "type": "university",
+     "research": "Vật lý thiên văn tương đối tính và năng lượng cao (phụt khí AGN, siêu tân tinh suy sụp lõi, sao neutron), sóng hấp dẫn và tương đối số, vũ trụ học tính toán và cấu trúc lớn, giao thoa vô tuyến VLBI và Event Horizon Telescope, sao biến quang và Gaia, ngoại hành tinh.",
+     "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/departament-astronomia-astrofisica.html",
+     "coverage": "full",
+     "structure": "Khoa thành lập năm 1995 thuộc Facultat de Física; các nhóm nghiên cứu gồm HERA (vật lý thiên văn tương đối tính và năng lượng cao), CAMAP (mô phỏng plasma thiên văn), GWNR (sóng hấp dẫn và tương đối số), vũ trụ học tính toán, thiết bị thiên văn; Đài thiên văn UV ở Paterna.",
+     "structureUrl": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/departament/presentacio/presentacio-1285854555043.html",
+     "scopeNote": "Đủ giảng viên – nhà nghiên cứu và nhân sự nghiên cứu khác của khoa theo hai trang danh sách nhân sự (11/2026), phân loại theo chức danh ghi trên trang; không chia theo nhóm vì trang không ghi; bỏ nhân viên hành chính.",
+     "units": [
+      {
+       "name": "Khoa Thiên văn và Vật lý thiên văn (DAA)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "UV",
+       "topics": "HERA, CAMAP, sóng hấp dẫn và tương đối số, vũ trụ học tính toán, VLBI/EHT, sao và ngoại hành tinh, thiết bị thiên văn.",
+       "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/unitat-docent-1285854554961.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "Vicente Quilis Quilis",
+          "role": "Trưởng khoa, GS",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/unitat-docent-1285854554961.html"
+         },
+         {
+          "name": "Miguel Angel Aloy Toras",
+          "role": "Giáo sư (Catedràtic)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Juan Bautista Fabregat Llueca",
+          "role": "Giáo sư (Catedràtic)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Jose Antonio Font Roda",
+          "role": "Giáo sư (Catedràtic)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Jose Carlos Guirado Puerta",
+          "role": "Giáo sư (Catedràtic)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Jose Maria Marti Puig",
+          "role": "Giáo sư (Catedràtic)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Vicent Josep Martinez Garcia",
+          "role": "Giáo sư (Catedràtic)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Jose Antonio Muñoz Lozano",
+          "role": "Giáo sư (Catedràtic)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Manel Perucho Pla",
+          "role": "Giáo sư (Catedràtic)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Pablo Cerda Duran",
+          "role": "Giảng viên biên chế (Titular / Permanent)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Ivan Marti Vidal",
+          "role": "Giảng viên biên chế (Titular / Permanent)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Andres Moya Bedon",
+          "role": "Giảng viên biên chế (Titular / Permanent)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Martin Franz Obergaulinger",
+          "role": "Giảng viên biên chế (Titular / Permanent)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Susana Planelles Mira",
+          "role": "Giảng viên biên chế (Titular / Permanent)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Alejandro Torres Forne",
+          "role": "Giảng viên biên chế (Titular / Permanent)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Pablo Arnalte Mur",
+          "role": "Giảng viên biên chế (Titular / Permanent)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Michael Gabler",
+          "role": "Giảng viên biên chế (Titular / Permanent)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Juan Bautista Climent Oliver",
+          "role": "Giảng viên trợ lý tiến sĩ (Ajudant Doctor)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Miquel Miravet Tenes",
+          "role": "Giảng viên trợ lý tiến sĩ (Ajudant Doctor)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "David Valles Perez",
+          "role": "Giảng viên trợ lý tiến sĩ (Ajudant Doctor)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Camilla Danielski",
+          "role": "Nhà nghiên cứu theo chương trình xuất sắc (Ramón y Cajal, Juan de la Cierva, CIDEGENT...)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Daniela Doneva",
+          "role": "Nhà nghiên cứu theo chương trình xuất sắc (Ramón y Cajal, Juan de la Cierva, CIDEGENT...)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Nicolas Sanchis Gual",
+          "role": "Nhà nghiên cứu theo chương trình xuất sắc (Ramón y Cajal, Juan de la Cierva, CIDEGENT...)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Gerard Navo Perez",
+          "role": "Nhà nghiên cứu theo chương trình xuất sắc (Ramón y Cajal, Juan de la Cierva, CIDEGENT...)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Milton Javier Ruiz Meneses",
+          "role": "Nhà nghiên cứu theo chương trình xuất sắc (Ramón y Cajal, Juan de la Cierva, CIDEGENT...)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Mauro Stefanon",
+          "role": "Nhà nghiên cứu theo chương trình xuất sắc (Ramón y Cajal, Juan de la Cierva, CIDEGENT...)",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Siddhartha Gurung Lopez",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Monu Sharma",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Saeed Fakhry",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Raquel Fores Toribio",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Simranpreet Kaur",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Walter Eduard Van Rossem",
+          "role": "Nghiên cứu sau tiến sĩ",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Ines Andrade Rainho",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Joan Balmon Anton",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Isac Barranco Llorca",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Santiago Javier Bonanad Hurtado",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Yessica Calatayud Borras",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Millan Carrero Martinez",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Guillem Fernandez Rodriguez",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Joao Carlos Gomes Rebelo",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Oscar Hervas Petit",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Kiara Hervella Seoane",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Yannik Hoche",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Maria Iranzo Muñoz",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Giorgio la Malfa",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Andres Laza Ramos",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Claudio Cesar Lazarte Melgar",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Shifang Li",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Bruno Longo",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Diego Martin Carrero",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Izarne Martinez Donato",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Marco Jose Molina Pradillo",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Oscar Monllor Berbegal",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Gabriele Palloni",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Salvador Rivero Bivia",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Giuseppe Rivieccio",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Anastasios Theodoropoulos",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Fabrizio Venturi Piñas",
+          "role": "NCS / nhà nghiên cứu đang đào tạo",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Victor Alamo Felipo",
+          "role": "Kỹ thuật viên nghiên cứu",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Pau Canet Banyuls",
+          "role": "Kỹ thuật viên nghiên cứu",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Elena Gonzalez Martinez",
+          "role": "Kỹ thuật viên nghiên cứu",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Olena Komarova",
+          "role": "Kỹ thuật viên nghiên cứu",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Christian Moya Royo",
+          "role": "Kỹ thuật viên nghiên cứu",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Sian Grace Phillips",
+          "role": "Kỹ thuật viên nghiên cứu",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Miriam Rodriguez Sanchez",
+          "role": "Kỹ thuật viên nghiên cứu",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Sander Theodorus Mar Schouws",
+          "role": "Kỹ thuật viên nghiên cứu",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Dimitra Tseneklidou",
+          "role": "Kỹ thuật viên nghiên cứu",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Nino Villanueva Espinosa",
+          "role": "Kỹ thuật viên nghiên cứu",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Joan Josep Ferrando Bargues",
+          "role": "Giáo sư danh dự",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         },
+         {
+          "name": "Juan Antonio Morales Lladosa",
+          "role": "Giáo sư danh dự",
+          "url": "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.uv.es/uvweb/departament-astronomia-astrofisica/ca/personal/professorat-personal-investigador/altre-personal-unitat-1286030915065.html"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "ESP",
+ "checked": "2026-11-28",
+ "pin": 5,
+ "coordinateNote": "Toạ độ là tâm thành phố gần đúng (kinh độ, vĩ độ), không phải vị trí toà nhà. Bản đồ gồm cả quần đảo Canary (IAC ở Tenerife, ING ở La Palma).",
+ "listSource": "https://somma.es/"
+}

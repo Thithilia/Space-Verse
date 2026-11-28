@@ -1,0 +1,95 @@
+@inst Universität Bonn — Argelander-Institut für Astronomie
+structure: Argelander-Institut für Astronomie (AIfA), Fachgruppe Physik/Astronomie, Universität Bonn; giám đốc điều hành: Cristiano Porciani. Khoảng 130 nhân sự, gần một nửa là nhà khoa học
+structureUrl: https://www.astro.uni-bonn.de/en/institute
+coverage: full
+scope: Gồm 9 nhóm theo trang Research của AIfA (11/2026), với thành viên lấy từ mục “Our Members/Group Members” của từng nhóm, cộng nhóm HISKP (Kroupa) và danh bạ toàn viện. Lưu ý: danh bạ toàn viện chỉ hiện những người đồng ý công khai, nên có thể thiếu người; nhóm Schneider, Langer và Viti chưa có danh sách thành viên trên trang nhóm.
+
+#unit Galaxy Clusters, Cosmology, X-ray Astronomy (Reiprich)
+parent: Argelander-Institut für Astronomie
+topics: Vũ trụ học, cụm thiên hà, sợi vũ trụ và lỗ đen siêu khối lượng qua tia X, quang học và vô tuyến; quan sát tia X các mẫu lớn cụm thiên hà (va chạm cụm, tương tác khí cụm với lỗ đen trung tâm), ràng buộc vật chất tối và năng lượng tối.
+src: https://www.aifa.uni-bonn.de/en/research/ga
+p: Thomas Reiprich | Giáo sư; trưởng nhóm | https://www.aifa.uni-bonn.de/members/professors/thomas-reiprich
+pp: NCV | Florian Pacaud; Angie Veronica; Yuanyuan Zhao
+pp: Thành viên (trang không ghi ngạch) | Jakob Dietl
+
+#unit Radio Astronomy & Interstellar Medium (Bigiel)
+parent: Argelander-Institut für Astronomie
+topics: Quan sát phân bố và tính chất vật lý của khí, bụi và vai trò của chúng trong hình thành sao ở thiên hà, từ đám mây phân tử đến quy mô thiên hà; chủ yếu ở bước sóng vô tuyến, kết hợp hồng ngoại, UV, quang học.
+src: https://www.aifa.uni-bonn.de/en/research/radio-astro-and-interstellar-medium/radioastro-interstellar-team
+p: Frank Bigiel | Giáo sư; trưởng nhóm | https://www.aifa.uni-bonn.de/members/professors/frank-bigiel
+pp: PD | Dario Colombo
+pp: Thành viên (trang không ghi ngạch) | Helene Antonia Kast; Jessica Mills; Minou Greve; Ina Galić; Zein Bazzi
+pp: THS | Dinesh Maheswari; Lars Van Engelshoven; Jatin Chopra; Anagha Antony; Anna Vervelaki
+
+#unit Millimeter/Sub-Millimeter Astronomy (Bertoldi)
+parent: Argelander-Institut für Astronomie
+topics: Hình thành sao, tiến hóa thiên hà và cụm thiên hà, môi trường liên sao đặc qua bước sóng milimét/dưới milimét; kính CCAT (FYST), khảo sát COSMOS; nút Đức của Trung tâm ALMA châu Âu (cùng Cologne); SFB1601, PUNCH4NFDI.
+src: https://www.aifa.uni-bonn.de/en/research/mm-submm-astronomy/mm-submm-astro
+p: Frank Bertoldi | Giáo sư; trưởng nhóm | https://www.aifa.uni-bonn.de/members/professors/frank-bertoldi
+pp: NCV | Kaustuv moni Basu; Stefanie Mühle; Reinhold Schaaf; Christos Karoumpis
+pp: NCV — PUNCH4NFDI, quản trị web AIfA | Sonja Felder
+pp: NCS | Sylvia Adscheid; Ankur Dev; Tejas Oak; Andrea Guerrero
+pp: THS | Elyas Farah; Zhengxu Hau; Nele Lassalle; Diana Victoria Lopez Navarro; Selina Ortner; Bruno da Rocha Schultz; Julius Zimmler
+
+#unit Radio- and X-Ray Astronomy (Kerp)
+parent: Argelander-Institut für Astronomie
+topics: Phân tích kết hợp vô tuyến và tia X, từ Ngân Hà đến thiên hà hoạt động; máy chủ HI Bonn, kính Astropeiler Stockert.
+src: https://www.aifa.uni-bonn.de/en/research/rg-kerp-radio-and-x-ray-astronomy/radio-xray
+pp: PDZ — trưởng nhóm | Jürgen Kerp
+pp: Thành viên (trang không ghi ngạch) | Vanessa Schulz
+
+#unit Large-Scale Structure of the Universe (Porciani)
+parent: Argelander-Institut für Astronomie
+topics: Hình thành và tiến hóa cấu trúc vũ trụ: cấu trúc quy mô lớn, vật chất tối và năng lượng tối, phi Gauss nguyên thủy, khảo sát dịch chuyển đỏ thiên hà, mô phỏng N-body và thủy động, tái ion hóa, hình thành thiên hà.
+src: https://www.aifa.uni-bonn.de/en/research/rg-porciani-large-scale-structure-of-the-universe/large-scale-structure-of-the-universe
+p: Cristiano Porciani | Giáo sư; trưởng nhóm; giám đốc điều hành AIfA | https://www.aifa.uni-bonn.de/members/professors/cristiano-porciani
+pp: NCV | Alexander Eggemeier; Emilio Romano-Diaz; Mohammadreza Ayromlou
+pp: Thành viên (trang không ghi ngạch) | Elena Marcuzzo; Gervit Kumar Trehan; Toka Alokda; Milan Staffehl; Maximilian Thomas; Mohammadreza Torkamani
+pp: THS | Rishabh Ranjan; Laksh Gupta; Kyriopoulos Georgios; Devashri Kulkarni
+
+#unit Astrophysical Fluids and Plasmas (Schober)
+parent: Argelander-Institut für Astronomie
+topics: Chất lưu và plasma vũ trụ, nhiễu loạn và khuếch đại từ trường vũ trụ (dynamo).
+src: https://www.aifa.uni-bonn.de/en/research/astrophysical-fluids-and-plasmas/astrophysical-fluids-and-plasmas
+p: Jennifer Schober | Giáo sư; trưởng nhóm | https://www.aifa.uni-bonn.de/members/professors/jennifer-schober
+pp: NCV | Deepen Garg; Neco Kriel
+pp: Thành viên (trang không ghi ngạch) | Barshan Ray; Kent Barbey
+pp: THS | Vasco Silver; Stefanos Lialios; Constanza Espinoza Dupouy
+
+#unit Gravitational Lensing and Cosmology (Schneider)
+parent: Argelander-Institut für Astronomie
+topics: Lý thuyết và quan sát thấu kính hấp dẫn yếu và thấu kính cụm, vật chất tối, năng lượng tối.
+src: https://www.aifa.uni-bonn.de/en/research/rg-schneider-gravitational-lensing-and-cosmology/gravitational-lensing-and-cosmology
+pp: Giáo sư cao niên (Senior Professor); trưởng nhóm | Peter Schneider
+
+#unit Stellar Astrophysics (Langer)
+parent: Argelander-Institut für Astronomie
+topics: Tiến hóa sao khối lượng lớn, tương tác sao đôi, vật lý hạt nhân thiên văn, siêu tân tinh và chớp gamma, thủy động lực sao và quanh sao.
+src: https://www.aifa.uni-bonn.de/en/research/rg-langer-stellar-astrophysics/stellar-astrophysics
+pp: Giáo sư cao niên (Senior Professor); trưởng nhóm | Norbert Langer
+
+#unit Astrochemistry — Hertz Chair (Viti)
+parent: Argelander-Institut für Astronomie
+topics: Hoá học thiên văn.
+src: https://www.aifa.uni-bonn.de/members/professors/serena-viti
+p: Serena Viti | Giáo sư — Hertz Chair of Astrochemistry | https://www.aifa.uni-bonn.de/members/professors/serena-viti
+
+#unit Nhân sự khác của viện (chưa ghi nhóm)
+kind: Danh sách toàn viện
+parent: Argelander-Institut für Astronomie
+topics: Những người có trong danh bạ AIfA nhưng không xuất hiện trên trang thành viên của nhóm nào (một số nhóm như Schneider, Langer, Viti chưa có danh sách thành viên).
+note: Danh bạ chỉ ghi học vị: người có “Dr.” ghi là nghiên cứu viên; người còn lại có thể là nghiên cứu sinh, học viên hoặc nhân viên.
+src: https://www.aifa.uni-bonn.de//en/institute/members
+pp: NCV | Callum Lynn; Lucas Porth; Malte Tewes; Mandar Karandikar; Matteo Cataneo; Michael Bird; Ole Marggraf; Oliver-Mark Cordes; Patrick Simon; Reiko Nakajima; Thomas Erben
+pp: Nhân sự (chưa rõ ngạch) | Andreas Bödewig; Caroline Mannes; Götz Gräfener; Hao He; Jill Westerfield; Michael Kovac; Regina Tempel; Yanhanle Zhao; Yinghua Huang
+pp: Giáo sư danh dự / đã nghỉ | Ulrich Klein; Wolfgang Kundt; Gerd Prölss; Max Römer
+
+#unit Stellar Populations and Dynamics (HISKP)
+parent: Helmholtz-Institut für Strahlen- und Kernphysik, làm việc tại AIfA
+topics: Quần thể sao, động lực học sao và thiên hà, kiểm nghiệm lý thuyết hấp dẫn.
+note: Chủ đề tóm tắt sơ bộ.
+src: https://www.aifa.uni-bonn.de//en/institute/members ; https://www.astro.uni-bonn.de/members/hiskp
+pp: GSTN | Pavel Kroupa
+pp: GS | Akram Hasani Zonoozi
+pp: NCV | Ingo Thies; Jan Pflamm-Altenburg; Sambaran Banerjee
+pp: Nhân sự (chưa rõ ngạch) | Benjamin Gaete; Wenjie Wu; Dong Zhang; Nils Wittenburg

@@ -5,6 +5,7 @@ HEO's MIT and CC BY 4.0 grants do not replace the licenses of the following comp
 | Component | Version / source | License and notices |
 | --- | --- | --- |
 | GSAP | 3.15.0; https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js | [GSAP Standard License](https://gsap.com/standard-license/); original copyright notice retained in `assets/vendor/gsap.min.js`; see `assets/vendor/README.md`. Not MIT. |
+| D3.js | 7.9.0; build-time dependency in `atlas/source/d3.cjs`; https://d3js.org | ISC; copyright 2010-2023 Mike Bostock. Full license in `licenses/ISC-D3.txt`. |
 | Noto Serif | Noto Project Authors; https://github.com/notofonts/latin-greek-cyrillic | SIL OFL 1.1; full text and copyright in `assets/fonts/NotoSerif-OFL.txt`. |
 | Nunito Sans | Nunito Sans Project Authors; https://github.com/Fonthausen/NunitoSans | SIL OFL 1.1; full text and copyright in `assets/fonts/NunitoSans-OFL.txt`. |
 | @playwright/test, playwright, playwright-core | 1.60.0 in `package-lock.json`; https://github.com/microsoft/playwright | Apache-2.0; development/test dependencies. Keep upstream licenses/notices when redistributing those packages. |

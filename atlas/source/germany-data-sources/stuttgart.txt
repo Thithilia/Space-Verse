@@ -1,0 +1,24 @@
+@inst Universität Stuttgart — Deutsches SOFIA Institut
+structure: Deutsches SOFIA Institut (DSI), Universität Stuttgart; giám đốc lâu năm Alfred Krabbe đã nghỉ hưu tháng 6/2025
+structureUrl: https://astronomische-gesellschaft.de/de/aktivitaeten/publ/jb/inst/stuttgart/sofia/jb-dsi_uni_stuttgart-2024.pdf
+scope: Đài SOFIA ngừng hoạt động tháng 9/2022; năm 2024 DSI đóng hai cơ sở ở Mỹ (31.12.2024) và bắt đầu dự án SOFIA Data Center. Danh sách từ báo cáo thường niên 2024; không gồm nhân viên kỹ thuật, hành chính và các kỹ sư không có chức danh khoa học.
+
+#unit Astronomische Arbeitsgruppe
+parent: Deutsches SOFIA Institut
+topics: Phân tích dữ liệu hồng ngoại xa FIFI-LS: tâm Ngân Hà, vùng phân tử trung tâm (CMZ), hình thành sao khối lượng lớn ở M82 và NGC 253.
+src: https://astronomische-gesellschaft.de/de/aktivitaeten/publ/jb/inst/stuttgart/sofia/jb-dsi_uni_stuttgart-2024.pdf
+pp: GS — cựu giám đốc DSI, nghỉ hưu 6/2025 | Alfred Krabbe
+pp: NCV | Christof Iserlohe; Maja Kazmierczak-Barthel; Jürgen Wolf; Bernhard Schulz
+pp: NCV — nhà khoa học thiết bị FIFI-LS | Christian Fischer
+
+#unit Thiết bị, kỹ thuật bay và nghiên cứu che khuất
+kind: Nhóm kỹ thuật – khoa học
+parent: Deutsches SOFIA Institut
+topics: Kỹ thuật kính thiên văn SOFIA, dự án khinh khí cầu tầng bình lưu ESBO/STUDIO, mô hình hoá đường cong ánh sáng che khuất sao bởi thiên thể Hệ Mặt Trời.
+src: https://astronomische-gesellschaft.de/de/aktivitaeten/publ/jb/inst/stuttgart/sofia/jb-dsi_uni_stuttgart-2024.pdf
+pp: GS | Jörg Wagner
+pp: Kỹ sư thiết bị khoa học; nghiên cứu che khuất | Bastian Knieling
+pp: NCV — kỹ sư kính thiên văn trưởng | Oliver Zeile
+pp: NCS | Andre Beck; Philipp Maier; Karsten Schindler
+pp: THS | Marvin Rothmeier
+xx: Nghiên cứu sinh bên ngoài | Aaron Bryant; Rainer Hönle

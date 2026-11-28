@@ -1,0 +1,56 @@
+@inst Observatoire de Paris-PSL — LTE (Laboratoire Temps Espace, gồm IMCCE và SYRTE cũ)
+city: paris
+type: institute
+url: https://lte.observatoiredeparis.psl.eu/
+research: Lịch thiên văn và cơ học thiên thể (lịch INPOP, ổn định Hệ Mặt Trời, tiến hóa khí hậu cổ), thiên thể nhỏ và vệ tinh (Gaia, che khuất sao, sao băng FRIPON), hệ quy chiếu thời gian-không gian, đồng hồ nguyên tử, tự quay Trái Đất, lịch sử thiên văn.
+coverage: partial
+structure: Khoa học bộ thứ ba của Observatoire de Paris-PSL, lập 1/1/2025 từ việc hợp nhất SYRTE và IMCCE; chín đội nghiên cứu.
+structureUrl: https://lte.observatoiredeparis.psl.eu/-Equipes-de-recherche-
+scope: Ba đội thiên văn thuộc IMCCE cũ (ASD, PEGASE, ACME) và đội Théorie et Métrologie của SYRTE cũ lấy đủ theo trang thành viên từng đội; đội hệ quy chiếu thiên văn – trắc địa (REFAG) chỉ có người phụ trách dịch vụ. Các đội đồng hồ nguyên tử, thang thời gian và cảm biến lượng tử không đưa vào vì thuộc vật lý đo lường. Danh bạ LTE cần đăng nhập.
+
+#unit ASD — Thiên văn và hệ động lực
+parent: LTE, Observatoire de Paris-PSL
+topics: Lịch hành tinh INPOP, ổn định lâu dài Hệ Mặt Trời, nghiệm thiên văn cho khí hậu cổ Trái Đất và Sao Hỏa, động lực học hệ ngoại hành tinh, hệ Hamilton.
+url: https://www.imcce.fr/recherche/equipes/asd/
+src: https://www.imcce.fr/recherche/equipes/asd/members
+pp: Nhà nghiên cứu biên chế | Alain Albouy; Gwenaël Boué; Alain Chenciner; Pierre Auclair-Desrotour; Jacques Féjoz; Jacques Laskar; Laurent Niederman; Nicolas Rambaux; Philippe Robutel; David Sauzin
+pp: Kỹ sư | Pau Bujons; Mickaël Gastineau; Hervé Manche; Eliaz Pitavy
+pp: PD | Mar Giralt; Paul Ramond; Arsen Sultanov; Yujing Wu
+pp: NCS | Aya Alnajjarine; Baptiste Loire; Pierre-Louis Phan; Alexandre Prieur; Julie Vermersch
+
+#unit PEGASE — Hành tinh học và động lực học thiên thể nhỏ
+parent: LTE, Observatoire de Paris-PSL (đặt tại Đài thiên văn Lille)
+topics: Vệ tinh tự nhiên và vành đai, tiểu hành tinh đôi, sao băng, che khuất sao, dữ liệu Gaia cho thiên thể nhỏ.
+url: https://www.imcce.fr/recherche/equipes/pegase/
+src: https://www.imcce.fr/recherche/equipes/pegase/members
+pp: Trưởng đội | Kevin Baillié
+pp: Nhà nghiên cứu | Josselin Desmars; Marc Fouchard; Daniel Hestroffer; Valéry Lainey; Stéfan Renner; Vincent Robert; Melaine Saillenfest; Jérémie Vaubaillon; Alain Vienne; Jean-Louis Simon
+pp: Nhà thiên văn / GS danh dự | Jean-Eudes Arlot; Bruno Sicardy; William Thuillot
+pp: PD | Simon Anghel; Yaqiong Wang
+pp: NCS | Aisha Ashimbekova; Alexandre Bougakov; Raphaël Lallemand; Ziyu Liu; Shunjing Zhao
+pp: Kỹ sư | Pedro David
+
+#unit ACME — Thiên thể nhỏ, sao băng và quan sát
+parent: LTE, Observatoire de Paris-PSL
+topics: Quan sát và quỹ đạo tiểu hành tinh, mạng camera sao băng FRIPON, dịch vụ dữ liệu thiên thể nhỏ.
+url: https://www.imcce.fr/recherche/equipes/acme/
+src: https://www.imcce.fr/recherche/equipes/acme/
+pp: Nhà nghiên cứu biên chế | Jérôme Berthier; Mirel Birlan; François Colas; Florent Deleflie; Pascal Descamps; Lucie Maquet; Jonathan Normand; Frédéric Vachier
+pp: NCS | Julien Dubouil
+
+#unit Théorie et Métrologie (SYRTE cũ)
+parent: LTE
+topics: Thuyết tương đối và hệ quy chiếu tương đối tính, kiểm chứng các định luật vật lý cơ bản (MICROSCOPE, ACES), tìm vật chất tối bằng đồng hồ nguyên tử, trắc địa thời gian, sóng hấp dẫn và LISA.
+url: https://syrte.observatoiredeparis.psl.eu/spip/science/theorie/equipe/?lang=fr
+src: https://syrte.observatoiredeparis.psl.eu/spip/science/theorie/equipe/?lang=fr
+p: Pacôme Delva | Trưởng nhóm Théorie et Métrologie | https://syrte.observatoiredeparis.psl.eu/spip/science/theorie/equipe/?lang=fr
+pp: Nhân sự biên chế | Marie-Christine Angonin; Adrien Bourgoin; Christine Guerlin; Aurélien Hees; Marc Lilley; Christophe Le Poncin-Lafitte; Peter Wolf
+pp: PD | Miltiadis Chatzinikos; Robin Corgier; Olaf Hartwig; Nils Albin Nilsson
+pp: NCS | Samy Aoulad Lafkih; Christopher Aykroyd; Sébastien Fernandez; Jordan Gué; Nicolas Maron
+
+#unit REFAG — Hệ quy chiếu thiên văn – trắc địa (SYRTE cũ)
+parent: LTE
+topics: Hệ quy chiếu thiên văn bằng VLBI (ICRF), quay Trái Đất, liên kết với Gaia, thiên văn đo vị trí của AGN; Trung tâm Quy ước IERS.
+url: https://syrte.obspm.fr/spip/en/science/referentiels-astrogeodesiques/index.html
+src: https://syrte.obspm.fr/spip/fr/services/centre-de-conventions-de-l-iers/
+pp: Phụ trách Trung tâm Quy ước IERS | Christian Bizouard; Sébastien Lambert

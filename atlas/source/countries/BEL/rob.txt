@@ -1,0 +1,44 @@
+
+
+@inst Observatoire royal de Belgique / Koninklijke Sterrenwacht van België (ROB)
+city: bruxelles
+type: institute
+url: https://www.astro.oma.be/
+research: Viện khoa học liên bang (BELSPO): sao và thiên văn sao, vật lý Mặt Trời và thời tiết không gian (SIDC), hành tinh học (tự quay và cấu trúc trong của hành tinh), hệ quy chiếu và thời gian.
+coverage: limited
+structure: Bốn Operational Directorates (OD1 Hệ quy chiếu & Hành tinh học, OD2 Địa chấn & Trọng lực, OD3 Thiên văn & Vật lý thiên văn, OD4 Vật lý Mặt Trời & Thời tiết không gian / SIDC).
+structureUrl: https://www.astro.oma.be/en/scientific-research/solar-physics-space-weather/
+scope: OD3 Thiên văn & Vật lý thiên văn đủ danh sách theo trang Staff (11/2026). OD4 (SIDC, khoảng 40 người) và mảng hành tinh học của OD1 không công bố danh sách nhân sự, chỉ ghi người được nêu tên trong nguồn 2024–2026. Bỏ mảng địa chấn và GNSS vì ngoài thiên văn.
+
+#unit Astronomy & Astrophysics (OD3)
+parent: Observatoire royal de Belgique
+topics: Tiến hóa sao (sao AGB, sao biến quang Cepheid), sao khối lượng lớn, địa chấn học sao, tốc độ quay và thành phần hoá học sao A/B, quang phổ định lượng, tinh vân hành tinh, sao đôi; dự án Gaia, HERMES, VMC, BRASS, số hoá phim ảnh thiên văn.
+url: https://aa.oma.be/
+src: https://aa.oma.be/staff
+pp: Trưởng bộ phận A&A | Martin Groenewegen
+pp: NCV | Ronny Blomme; Peter De Cat; Yves Frémat; Alex Lobel; Laurent Mahy; Griet Van de Steene
+pp: NCV — FedTWin (bán thời gian, cùng ULB) | Thibault Merle
+pp: Trưởng dịch vụ Thông tin khoa học; hình thành và tiến hóa sao | Rene Oudmaijer
+pp: Dịch vụ Thông tin khoa học, Lưu trữ & Thư viện | Hilde Langenaken
+pp: Dự án số hoá | Anatoliy Ivantsov; Joan Vandekerckhove
+pp: NCS | Tom Henry
+pp: Cộng tác viên tình nguyện | Patricia Lampens; Thierry Pauwels; Peter van Hoof
+
+#unit Solar Physics & Space Weather (OD4 / SIDC)
+parent: Observatoire royal de Belgique
+topics: Vật lý vành nhật hoa và gió Mặt Trời, thời tiết không gian (Regional Warning Center Belgium, ESA SWE), chỉ số vết đen Mặt Trời quốc tế (WDC-SILSO), thiết bị không gian (EUI trên Solar Orbiter, SWAP/LYRA trên PROBA2, ASPIICS trên PROBA-3), trạm vô tuyến Humain, kính USET.
+url: https://www.sidc.be/
+src: https://www.astro.oma.be/en/scientific-research/solar-physics-space-weather/
+note: Bộ phận khoảng 40 người nhưng trang "The SIDC Team" không hiển thị danh sách; chỉ ghi những người được nêu tên trong nguồn ROB/SIDC năm 2025–2026.
+pp: NCV | Cis Verbeeck; Marie Dominique; Sabrina Bechet; Véronique Delouille
+pp: NCV — điều phối WDC-SILSO | Laure Lefèvre
+
+#unit Reference Systems & Planetology (OD1) — Planetary Science
+parent: Observatoire royal de Belgique
+topics: Tự quay, trường hấp dẫn và thủy triều của các hành tinh đất đá và vệ tinh lớn (Sao Hỏa, Sao Thủy, Sao Kim, vệ tinh băng), khoa học vô tuyến (RISE/InSight, LaRa/ExoMars), sinh học vũ trụ.
+url: https://www.astro.oma.be/en/scientific-research/reference-systems-and-planetology/planetary-science/
+src: https://www.astro.oma.be/common/pdf/y_reports/AnnualReport2024.pdf
+note: Không có trang nhân sự; danh sách lấy từ báo cáo thường niên 2024 và trang cá nhân.
+p: Véronique Dehant | Nghiên cứu viên cấp cao; trưởng bộ phận OD1 2010–2024; GS danh dự UCLouvain | https://homepage.oma.be/veroniq
+pp: NCV | Özgür Karatekin; Sébastien Le Maistre; Jérémy Rekier; Orkun Temel
+pp: PD | Cem Berk Senel

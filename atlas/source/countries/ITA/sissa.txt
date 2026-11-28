@@ -1,0 +1,31 @@
+@inst SISSA – Scuola Internazionale Superiore di Studi Avanzati
+city: trieste
+type: university
+url: https://www.sissa.it/
+research: Vũ trụ học và vũ trụ sơ khai, bức xạ phông vi sóng (LiteBIRD, Simons Observatory) và cấu trúc quy mô lớn, hình thành – tiến hóa thiên hà, thiên văn năng lượng cao, vật lý sao, sóng hấp dẫn, vật lý hạt thiên văn và lực hấp dẫn.
+coverage: full
+structure: Khu vực Vật lý của SISSA gồm nhóm Vật lý thiên văn và Vũ trụ học (Astrophysics and Cosmology, ~8 biên chế, nhiều PD và ~25 NCS) và nhóm Vật lý hạt thiên văn (Astroparticle Physics); cùng ICTP và INAF-OATs lập viện IFPU.
+structureUrl: https://www.sissa.it/ap
+scope: Hai nhóm thiên văn của SISSA theo danh bạ đơn vị (11/2026): Astrophysics and Cosmology (65 người) và Astroparticle and Gravitational Physics (79 người); danh bạ không ghi chức danh, một số người là thành viên liên kết từ INAF-OATs, ICTP, Đại học Trieste.
+
+#unit Astrophysics and Cosmology Group
+parent: SISSA
+topics: Vũ trụ học, CMB và cấu trúc quy mô lớn, thiên hà, năng lượng cao, sao, sóng hấp dẫn.
+url: https://www.sissa.it/ap
+src: https://idman.web-services.sissa.it/organizationalUnitDetails/57
+src: https://www.sissa.it/ap/research/research.php
+p: Nicoletta Krachmalnicoff | Điều phối viên nhóm | https://idman.web-services.sissa.it/organizationalUnitDetails/57
+pp: Giảng viên / nghiên cứu viên biên chế | Alessandro Bressan; Annalisa Celotti; Antonio Lanza; Carlo Baccigalupi; Francesca Perrotta; Mario Spera
+pp: Nghiên cứu sau tiến sĩ | Alessandro Carones; Gayathri Gururajan; Samuele Marco Silveravalle; Tommaso Ronconi
+pp: Nghiên cứu sinh | Aliza Mustafa; Carlos Alonso Álvarez; Claudio Ranucci; Emma Dreas; Florie Carralot; Francesco Gabrielli; Giovanni Antinozzi; Martina Torsello; Michele Bosi; Milena Valentini; Sijil Jose
+pp: Giáo sư danh dự | Luigi Danese
+pp: Cộng tác viên ngoài SISSA (INAF) | Laura Silva; Marcella Massardi
+pp: Thành viên (danh bạ không ghi chức danh) | Alessandro Verganti; Athul Kuruvai Parambil Soman; Alessandro Renzi; Cristina Letizia Maddanu; Carmelita Carbone; Chi Thanh Nguyen; Cristiano Ugolini; Daniele Defrancesco; Davide Luchina; Elisabeth-Adelheid Keppler; Enrico Veraldi; Francesco Longo; Giuliana Maria Claudia Travaglino; Gauri Sharma; Giulio Fabbian; Irene Iorio; Ilia Musco; John Matthew Houghteling; John Miller; Karnchana Aroonrueang; Kavish Sardana; Kendall Gale Shepherd; Margherita Imbriani; Marta Corioni; Marco Raveri; Margherita De Toma; Maria Vittoria Zanchettin; Matteo Costanzi; Mayurakshi Mukherjee; Olga Pietrosanti; Ritabik Banerjee; Rahul Srinivasan; Riccardo Valdarnini; Roberto Caiozzo; Serena Giardiello; Stefano Cristiani; Thomas George P; Tiziano Schiavone; Xiaoting Fu; Yacer Boumechta; Yang Chen
+
+#unit Astroparticle and Gravitational Physics Group
+parent: SISSA
+topics: Vật chất tối, năng lượng tối, vũ trụ sơ khai, môi trường giữa các thiên hà, sóng hấp dẫn, lý thuyết hấp dẫn cổ điển và lượng tử, vật lý hạt thiên văn.
+url: https://www.sissa.it/app/
+src: https://idman.web-services.sissa.it/organizationalUnitDetails/64
+p: Matteo Viel | Điều phối viên nhóm | https://idman.web-services.sissa.it/organizationalUnitDetails/64
+pp: Thành viên (biên chế, PD, NCS – không phân loại) | Anna D'Ambrosio; Aaron Collavini; Alessandro Camilletti; Anamaria Hell; Andrea De Simone; Andrea Muñoz Gutiérrez; Andrea Trost; Angelo Rosa; Antonia Micol Frassino; Barun Maity; Benjamin Camacho Quevedo; Cecilia Oliveri; Chantal Laure Pitte; Chetan Prakash; Chi Zhang; Clemente Smarra; Davide Ciattaglia; Daniele Perri; David Francisco Camarena Torres; Erika Sottocorno; Elena Pinetti; Elena Sarpa; Emiliano Sefusatti; Emilio Bellini; Emma Albertini; Enrico Garaldi; Farid Thaalba; Francesco Sinigaglia; Francesco Verdiani; Francescopaolo Lopez; Gabriele Russo; Gianluca Minichetti; Gabriele Autieri; Gabriele Parimbelli; Giulio Neri; Hooman Neshat; Isabella Carucci; João Magueijo; José Guillermo Lara Delgado; Julio Arrechea; Kallol Dey; Lidia Gomes Da Silva; Lodovico Capuano; Lorenzo Copparoni; Lorenzo Ubaldi; Margherita Pulga; Massimiliano Spadafora; Michael Mancini; Mak Pavičević; Marco Crisostomi; Mariia Khelashvili; Massimo Vaglio; Matteo Biagetti; Miguel Ángel Andrés Bezares Figueroa; Mirko Boezio; Mohammad Reza Khansari; Piero Ullio; Pranjal Ralegankar; Qile Zhang; Rahul Srinivasan; Ramiro Cayuso; Ran Chen; Riccardo Murgia; Rocco D'Agostino; Rohit Subbarayan Chandramouli; Scott Hagen; Stefano Ansoldi; Stefano Borgani; Stefano Liberati; Thomas Lovo; Takuya Okawa; Tomáš Šoltinský; Valentin Pomakov; Vid Iršič; Vincenzo Naso; Walter Arata; Warin Patrick McBlain; Yiqi Xie

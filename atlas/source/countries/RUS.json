@@ -1,0 +1,1258 @@
+{
+ "cities": [
+  {
+   "id": "nnovgorod",
+   "city": "Nizhny Novgorod",
+   "coordinates": [
+    44.0,
+    56.33
+   ],
+   "institutions": [
+    {
+     "name": "Institute of Applied Physics of the Russian Academy of Sciences (IAP RAS) — Astrophysics and Space Plasma",
+     "type": "institute",
+     "research": "Plasma vũ trụ, thiên văn vô tuyến, vật lý thiên văn lý thuyết.",
+     "url": "https://ipfran.ru",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://ipfran.ru",
+     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "rostov",
+   "city": "Rostov-na-Donu",
+   "coordinates": [
+    39.72,
+    47.23
+   ],
+   "institutions": [
+    {
+     "name": "Southern Federal University — Faculty of Physics (Astrophysics)",
+     "type": "university",
+     "research": "Vật lý thiên văn, vũ trụ học.",
+     "url": "https://sfedu.ru",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://sfedu.ru",
+     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "pushchino",
+   "city": "Pushchino",
+   "coordinates": [
+    37.63,
+    54.82
+   ],
+   "institutions": [
+    {
+     "name": "Pushchino Radio Astronomy Observatory (PRAO, ASC LPI)",
+     "type": "institute",
+     "research": "Pulsar, kính vô tuyến BSA và RT-22.",
+     "url": "https://www.prao.ru",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.prao.ru",
+     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "moscow",
+   "city": "Moskva",
+   "coordinates": [
+    37.62,
+    55.75
+   ],
+   "institutions": [
+    {
+     "name": "Sternberg Astronomical Institute, Lomonosov Moscow State University (SAI MSU)",
+     "type": "university",
+     "research": "Viện thiên văn lớn nhất nước Nga trong một trường đại học: sao và sao biến quang, thiên hà, vũ trụ học, vật lý thiên văn tương đối tính, mạng kính robot MASTER, đài quan sát Kislovodsk.",
+     "url": "http://www.sai.msu.ru/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "http://www.sai.msu.ru/",
+     "scopeNote": "Danh sách PDF của bộ môn (không ghi ngày cập nhật).",
+     "units": [
+      {
+       "name": "Relativistic Astrophysics Department",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Sternberg Astronomical Institute",
+       "topics": "Lỗ đen và đĩa bồi tụ, sao neutron, sóng hấp dẫn, vũ trụ học và lý thuyết hấp dẫn.",
+       "url": "https://xray.sai.msu.ru/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Nikolai Shakura",
+          "role": "Trưởng bộ môn",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Stanislav Alexeyev",
+          "role": "Nghiên cứu viên chính (leading researcher)",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Aleksandr Petrov",
+          "role": "Nghiên cứu viên chính (leading researcher)",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Sergei Popov",
+          "role": "Nghiên cứu viên chính (leading researcher)",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Konstantin Postnov",
+          "role": "Nghiên cứu viên chính (leading researcher)",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Olga Sazhina",
+          "role": "Nghiên cứu viên chính (leading researcher)",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Vyacheslav Zhuravlev",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Alexandr Kuranov",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Galina Lipunova",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Aleksej Toporenskij",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Polina Golysheva",
+          "role": "Nghiên cứu viên",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Polina Dyadina",
+          "role": "Nghiên cứu viên",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Yaroslav Lazovik",
+          "role": "Nghiên cứu viên",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Bagration Megrelishvili",
+          "role": "Kỹ sư / lập trình viên / trợ lý phòng thí nghiệm",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Kirill Parusov",
+          "role": "Kỹ sư / lập trình viên / trợ lý phòng thí nghiệm",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Natalia Shakura",
+          "role": "Kỹ sư / lập trình viên / trợ lý phòng thí nghiệm",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Dmitri Chirkov",
+          "role": "Kỹ sư / lập trình viên / trợ lý phòng thí nghiệm",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Marina Afonina",
+          "role": "Kỹ sư / lập trình viên / trợ lý phòng thí nghiệm",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Vlad Revnivtsev",
+          "role": "Thành viên (trang không ghi chức danh)",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Elena Emtsova",
+          "role": "Nghiên cứu sinh",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Vyacheslav Prokopov",
+          "role": "Nghiên cứu sinh",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Nikita Mitichkin",
+          "role": "Nghiên cứu sinh",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Danil Lisicin",
+          "role": "Nghiên cứu sinh",
+          "url": "https://xray.sai.msu.ru/personal"
+         },
+         {
+          "name": "Igor Bulygin",
+          "role": "Sinh viên",
+          "url": "https://xray.sai.msu.ru/personal"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://xray.sai.msu.ru/personal"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      },
+      {
+       "name": "Department of Galaxy and Variable Stars Studies",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Sternberg Astronomical Institute",
+       "topics": "Cấu trúc và động học Thiên Hà, sao biến quang (GCVS), cụm sao, Cepheid.",
+       "url": "https://www.sai.msu.ru/dept/var/",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. S. Rastorguev",
+          "role": "Trưởng bộ môn",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "Yu. N. Efremov",
+          "role": "Nghiên cứu viên chính (chief/leading researcher)",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "A. K. Dambis",
+          "role": "Nghiên cứu viên chính (chief/leading researcher)",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "A. M. Melnik",
+          "role": "Nghiên cứu viên chính (chief/leading researcher)",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "N. N. Samus",
+          "role": "Nghiên cứu viên chính (chief/leading researcher)",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "L. N. Berdnikov",
+          "role": "Nghiên cứu viên chính (chief/leading researcher)",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "V. G. Surdin",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "E. V. Glushkova",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "S. V. Antipin",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "I. M. Volkov",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "V. P. Goranskiy",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "O. V. Chumak",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "M. V. Zabolotskikh",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "A. V. Krylov",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "A. K. Magnitskiy",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "O. V. Vozyakova",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "O. V. Durlevich",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "A. V. Zharova",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "L. V. Mossakovskaya",
+          "role": "Kỹ sư / lập trình viên",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "E. S. Safonova",
+          "role": "Kỹ sư / lập trình viên",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "L. A. Sat",
+          "role": "Kỹ sư / lập trình viên",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "N. S. Volkova",
+          "role": "Kỹ sư / lập trình viên",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "S. E. Koposov",
+          "role": "Kỹ sư / lập trình viên",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "M. P. Galkina",
+          "role": "Kỹ sư / lập trình viên",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "N. A. Gorynya",
+          "role": "Kỹ sư / lập trình viên",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "A. M. Zubareva",
+          "role": "Kỹ sư / lập trình viên",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "M. V. Kuznetsov",
+          "role": "Kỹ sư / lập trình viên",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "S. I. Leonova",
+          "role": "Kỹ sư / lập trình viên",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         },
+         {
+          "name": "K. A. Sokolovskiy",
+          "role": "Kỹ sư / lập trình viên",
+          "url": "https://www.sai.msu.ru/dept/var/staff2.pdf"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.sai.msu.ru/dept/var/staff2.pdf"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Space Research Institute of the Russian Academy of Sciences (IKI RAS)",
+     "type": "institute",
+     "research": "Viện nghiên cứu không gian: vật lý thiên văn năng lượng cao (SRG/ART-XC, INTEGRAL), khoa học hành tinh (ExoMars), plasma không gian.",
+     "url": "https://iki.cosmos.ru/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://iki.cosmos.ru/",
+     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "Institute of Astronomy of the Russian Academy of Sciences (INASAN)",
+     "type": "institute",
+     "research": "Sao và môi trường liên sao, thiên văn hoá học, vật thể gần Trái Đất, sứ mệnh tử ngoại Spektr-UF.",
+     "url": "https://www.inasan.ru/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.inasan.ru/",
+     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "Lebedev Physical Institute — Astro Space Center (ASC LPI)",
+     "type": "institute",
+     "research": "Thiên văn vô tuyến và giao thoa vô tuyến cơ sở siêu dài (RadioAstron), pulsar, vũ trụ học lý thuyết.",
+     "url": "https://www.asc.rssi.ru/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.asc.rssi.ru/",
+     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "Moscow Institute of Physics and Technology (MIPT) — Laboratory of Relativistic Astrophysics",
+     "type": "university",
+     "research": "Tia (jet) tương đối tính từ AGN, từ quyển pulsar, VLBI; phân tích dữ liệu RadioAstron.",
+     "url": "https://rellab.mipt.ru/en/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://rellab.mipt.ru/en/staff",
+     "scopeNote": "Toàn bộ nhân sự phòng thí nghiệm theo trang Staff (11/2026).",
+     "units": [
+      {
+       "name": "Laboratory of Relativistic Astrophysics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Moscow Institute of Physics and Technology",
+       "topics": "Tia tương đối tính AGN, pulsar, VLBI.",
+       "url": "https://rellab.mipt.ru/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Elena E. Nokhrina",
+          "role": "Trưởng nhóm; nghiên cứu viên chính",
+          "url": "https://rellab.mipt.ru/en/staff"
+         },
+         {
+          "name": "Vasily S. Beskin",
+          "role": "Nghiên cứu viên chính / cao cấp",
+          "url": "https://rellab.mipt.ru/en/staff"
+         },
+         {
+          "name": "Ilya N. Pashchenko",
+          "role": "Nghiên cứu viên chính / cao cấp",
+          "url": "https://rellab.mipt.ru/en/staff"
+         },
+         {
+          "name": "Alexander V. Popkov",
+          "role": "Nghiên cứu viên",
+          "url": "https://rellab.mipt.ru/en/staff"
+         },
+         {
+          "name": "Timur I. Khalilov",
+          "role": "Nghiên cứu viên trẻ (junior researcher)",
+          "url": "https://rellab.mipt.ru/en/staff"
+         },
+         {
+          "name": "Arseny Y. Istomin",
+          "role": "Trợ lý phòng thí nghiệm (kỹ thuật)",
+          "url": "https://rellab.mipt.ru/en/staff"
+         },
+         {
+          "name": "Fedor A. Kniazev",
+          "role": "Trợ lý phòng thí nghiệm (kỹ thuật)",
+          "url": "https://rellab.mipt.ru/en/staff"
+         },
+         {
+          "name": "Vladimir V. Voloshinov",
+          "role": "Trợ lý phòng thí nghiệm (kỹ thuật)",
+          "url": "https://rellab.mipt.ru/en/staff"
+         },
+         {
+          "name": "Svetlana V. Kapuntsova",
+          "role": "Trợ lý phòng thí nghiệm (kỹ thuật)",
+          "url": "https://rellab.mipt.ru/en/staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://rellab.mipt.ru/en/staff"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "spb",
+   "city": "Sankt-Peterburg",
+   "coordinates": [
+    30.32,
+    59.94
+   ],
+   "institutions": [
+    {
+     "name": "Central (Pulkovo) Astronomical Observatory of the Russian Academy of Sciences",
+     "type": "institute",
+     "research": "Đo sao, cơ học thiên thể, vật lý Mặt Trời, sao đôi, thiên văn vô tuyến.",
+     "url": "http://www.gaoran.ru/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "http://www.gaoran.ru/",
+     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "Ioffe Institute — Astrophysics Division",
+     "type": "institute",
+     "research": "Vật lý thiên văn lý thuyết: sao neutron, vật lý thiên văn năng lượng cao, tia vũ trụ, plasma Mặt Trời; thiết bị tia gamma (Konus-Wind).",
+     "url": "https://www.ioffe.ru/",
+     "coverage": "full",
+     "structure": "",
+     "structureUrl": "https://www.ioffe.ru/",
+     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
+     "units": [
+      {
+       "name": "Department of Theoretical Astrophysics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Ioffe Institute",
+       "topics": "Sao neutron, plasma đặc, vũ trụ học sơ khai và hằng số cơ bản, hoá học thiên văn, pulsar.",
+       "url": "https://www.ioffe.ru/astro/DTA/",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. V. Ivanchik",
+          "role": "Trưởng bộ phận; nghiên cứu viên chính",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "A. Y. Potekhin",
+          "role": "Nghiên cứu viên chính / cao cấp",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "D. G. Yakovlev",
+          "role": "Nghiên cứu viên chính / cao cấp",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "A. D. Kaminker",
+          "role": "Nghiên cứu viên chính / cao cấp",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "S. A. Levshakov",
+          "role": "Nghiên cứu viên chính / cao cấp",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "V. A. Urpin",
+          "role": "Nghiên cứu viên chính / cao cấp",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "D. A. Baiko",
+          "role": "Nghiên cứu viên chính / cao cấp",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "D. P. Barsukov",
+          "role": "Nghiên cứu viên chính / cao cấp",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "A. I. Chugunov",
+          "role": "Nghiên cứu viên chính / cao cấp",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "M. E. Gusakov",
+          "role": "Nghiên cứu viên chính / cao cấp",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "K. P. Levenfish",
+          "role": "Nghiên cứu viên chính / cao cấp",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "D. D. Ofengeim",
+          "role": "Nghiên cứu viên chính / cao cấp",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "D. A. Shalybkov",
+          "role": "Nghiên cứu viên chính / cao cấp",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "P. S. Shternin",
+          "role": "Nghiên cứu viên chính / cao cấp",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "S. A. Balashev",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "O. A. Goglichidze",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "E. M. Kantor",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "A. A. Kozhberov",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "A. I. Ryabinkov",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "A. N. Fursov",
+          "role": "Nghiên cứu viên trẻ (junior research scientist)",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "D. N. Kosenko",
+          "role": "Nghiên cứu viên trẻ (junior research scientist)",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "K. Y. Kraav",
+          "role": "Nghiên cứu viên trẻ (junior research scientist)",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "O. A. Kurichin",
+          "role": "Nghiên cứu viên trẻ (junior research scientist)",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "I. D. Markozov",
+          "role": "Nghiên cứu viên trẻ (junior research scientist)",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "L. A. Shleiger",
+          "role": "Nghiên cứu viên trẻ (junior research scientist)",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "K. N. Telikova",
+          "role": "Nghiên cứu viên trẻ (junior research scientist)",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "J. S. Vorotyntseva",
+          "role": "Nghiên cứu viên trẻ (junior research scientist)",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "V. Y. Yurchenko",
+          "role": "Nghiên cứu viên trẻ (junior research scientist)",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "N. A. Zemlyakov",
+          "role": "Nghiên cứu viên trẻ (junior research scientist)",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "Ya. O. Ananyev",
+          "role": "Trợ lý nghiên cứu (research assistant)",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "P. A. Kislitsyn",
+          "role": "Trợ lý nghiên cứu (research assistant)",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "A. A. Shchepkin",
+          "role": "Trợ lý nghiên cứu (research assistant)",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         }
+        ],
+        "external": [
+         {
+          "name": "D. M. Beronya",
+          "role": "Thành viên liên kết (Department of Mathematical Physics)",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "A. V. Bobakov",
+          "role": "Thành viên liên kết (Department of Mathematical Physics)",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "A. A. Danilenko",
+          "role": "Thành viên liên kết (Department of Mathematical Physics)",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "A. V. Karpova",
+          "role": "Thành viên liên kết (Department of Mathematical Physics)",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "A. S. Tanashkin",
+          "role": "Thành viên liên kết (Department of Mathematical Physics)",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         },
+         {
+          "name": "D. A. Zyuzin",
+          "role": "Thành viên liên kết (Department of Mathematical Physics)",
+          "url": "https://www.ioffe.ru/astro/DTA/staff.html"
+         }
+        ],
+        "sources": [
+         "https://www.ioffe.ru/astro/DTA/staff.html"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Saint Petersburg State University — Department of Astronomy",
+     "type": "university",
+     "research": "Cơ học thiên thể, vật lý thiên văn, động lực học thiên hà, thiên văn vô tuyến; đào tạo cử nhân – tiến sĩ thiên văn.",
+     "url": "https://english.spbu.ru/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://english.spbu.ru/",
+     "scopeNote": "Trang tiếng Anh cũ của bộ môn; có thể đã lỗi thời. Chưa có bộ môn Vật lý thiên văn và Cơ học thiên thể.",
+     "units": [
+      {
+       "name": "Department of Astronomy (Faculty of Mathematics and Mechanics)",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Saint Petersburg State University",
+       "topics": "Đo sao (astrometry), cơ sở dữ liệu thiên văn, phân tích chuỗi thời gian.",
+       "url": "https://math.spbu.ru/en/chairs/dep19.html",
+       "researchers": {
+        "people": [
+         {
+          "name": "V. V. Vityasev",
+          "role": "Trưởng bộ môn; giáo sư",
+          "url": "https://math.spbu.ru/en/chairs/dep19.html"
+         },
+         {
+          "name": "A. A. Nikitin",
+          "role": "Giáo sư",
+          "url": "https://math.spbu.ru/en/chairs/dep19.html"
+         },
+         {
+          "name": "V. F. Osipov",
+          "role": "Giáo sư",
+          "url": "https://math.spbu.ru/en/chairs/dep19.html"
+         },
+         {
+          "name": "A. G. Gubanov",
+          "role": "Phó giáo sư (associate professor)",
+          "url": "https://math.spbu.ru/en/chairs/dep19.html"
+         },
+         {
+          "name": "I. S. Guseva",
+          "role": "Phó giáo sư (associate professor)",
+          "url": "https://math.spbu.ru/en/chairs/dep19.html"
+         },
+         {
+          "name": "V. I. Kiyaev",
+          "role": "Phó giáo sư (associate professor)",
+          "url": "https://math.spbu.ru/en/chairs/dep19.html"
+         },
+         {
+          "name": "E. N. Kopatskaya",
+          "role": "Phó giáo sư (associate professor)",
+          "url": "https://math.spbu.ru/en/chairs/dep19.html"
+         },
+         {
+          "name": "M. P. Mishchenko",
+          "role": "Phó giáo sư (associate professor)",
+          "url": "https://math.spbu.ru/en/chairs/dep19.html"
+         },
+         {
+          "name": "A. S. Tsvetkov",
+          "role": "Phó giáo sư (associate professor)",
+          "url": "https://math.spbu.ru/en/chairs/dep19.html"
+         },
+         {
+          "name": "S. D. Petrov",
+          "role": "Giảng viên (assistant)",
+          "url": "https://math.spbu.ru/en/chairs/dep19.html"
+         },
+         {
+          "name": "O. A. Titov",
+          "role": "Giảng viên (assistant)",
+          "url": "https://math.spbu.ru/en/chairs/dep19.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://math.spbu.ru/en/chairs/dep19.html"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
+     "networks": []
+    },
+    {
+     "name": "Institute of Applied Astronomy of the Russian Academy of Sciences (IAA RAS)",
+     "type": "institute",
+     "research": "Lịch thiên văn, đo sao vô tuyến, mạng VLBI Quasar.",
+     "url": "https://iaaras.ru/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://iaaras.ru/",
+     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "arkhyz",
+   "city": "Nizhny Arkhyz (SAO RAS)",
+   "coordinates": [
+    41.44,
+    43.65
+   ],
+   "institutions": [
+    {
+     "name": "Special Astrophysical Observatory of the Russian Academy of Sciences (SAO RAS)",
+     "type": "institute",
+     "research": "Kính quang học 6 m BTA và kính vô tuyến RATAN-600: thiên hà, AGN, sao, thiên văn vô tuyến.",
+     "url": "https://www.sao.ru/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.sao.ru/",
+     "scopeNote": "Mới có 3 phòng thí nghiệm có trang danh sách người (11/2026); SAO có hơn 100 nhà nghiên cứu.",
+     "units": [
+      {
+       "name": "Laboratory of Spectroscopy and Photometry of Extragalactic Objects",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Special Astrophysical Observatory",
+       "topics": "Phổ và trắc quang thiên hà, AGN, khí ion hoá; thiết bị SCORPIO trên kính 6 m.",
+       "url": "https://www.sao.ru/hq/lsfvo",
+       "researchers": {
+        "people": [
+         {
+          "name": "A. V. Moiseev",
+          "role": "Trưởng phòng thí nghiệm",
+          "url": "https://www.sao.ru/hq/lsfvo"
+         },
+         {
+          "name": "A. N. Burenkov",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sao.ru/hq/lsfvo"
+         },
+         {
+          "name": "S. N. Dodonov",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sao.ru/hq/lsfvo"
+         },
+         {
+          "name": "S. S. Kotov",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sao.ru/hq/lsfvo"
+         },
+         {
+          "name": "E. A. Malygin",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sao.ru/hq/lsfvo"
+         },
+         {
+          "name": "D. V. Oparin",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sao.ru/hq/lsfvo"
+         },
+         {
+          "name": "A. A. Smirnova",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sao.ru/hq/lsfvo"
+         },
+         {
+          "name": "R. I. Uklein",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sao.ru/hq/lsfvo"
+         },
+         {
+          "name": "V. R. Amirkhanyan",
+          "role": "Kỹ sư",
+          "url": "https://www.sao.ru/hq/lsfvo"
+         },
+         {
+          "name": "E. G. Chmyreva",
+          "role": "Kỹ sư",
+          "url": "https://www.sao.ru/hq/lsfvo"
+         },
+         {
+          "name": "A. E. Perepelicin",
+          "role": "Kỹ sư",
+          "url": "https://www.sao.ru/hq/lsfvo"
+         },
+         {
+          "name": "Arina Arshinova",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.sao.ru/hq/lsfvo"
+         },
+         {
+          "name": "Sirazieva",
+          "role": "Nghiên cứu sinh",
+          "url": "https://www.sao.ru/hq/lsfvo"
+         },
+         {
+          "name": "Yu. A. Galata",
+          "role": "Thực tập sinh nghiên cứu",
+          "url": "https://www.sao.ru/hq/lsfvo"
+         },
+         {
+          "name": "A. D. Yarovova",
+          "role": "Thực tập sinh nghiên cứu",
+          "url": "https://www.sao.ru/hq/lsfvo"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.sao.ru/hq/lsfvo"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      },
+      {
+       "name": "AstroLab — Astrospectroscopy Laboratory",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Special Astrophysical Observatory",
+       "topics": "Quang phổ sao độ phân giải cao, sao tiến hóa, thiết bị phổ.",
+       "url": "https://www.sao.ru/hq/ssl/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Valentina Klochkova",
+          "role": "Nghiên cứu viên chính",
+          "url": "https://www.sao.ru/hq/ssl/we.html"
+         },
+         {
+          "name": "Vladimir Panchuk",
+          "role": "Nghiên cứu viên chính",
+          "url": "https://www.sao.ru/hq/ssl/we.html"
+         },
+         {
+          "name": "Maksim Yushkin",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sao.ru/hq/ssl/we.html"
+         },
+         {
+          "name": "Nonna Tavolganskaya",
+          "role": "Nghiên cứu viên",
+          "url": "https://www.sao.ru/hq/ssl/we.html"
+         },
+         {
+          "name": "Ekaterina Islentieva",
+          "role": "Thực tập sinh nghiên cứu",
+          "url": "https://www.sao.ru/hq/ssl/we.html"
+         },
+         {
+          "name": "Gleb Zhuklevich",
+          "role": "Thực tập sinh nghiên cứu",
+          "url": "https://www.sao.ru/hq/ssl/we.html"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.sao.ru/hq/ssl/we.html"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      },
+      {
+       "name": "Group of Relativistic Astrophysics",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Special Astrophysical Observatory",
+       "topics": "Quan sát độ phân giải thời gian cao, vật thể tương đối tính, sự kiện tạm thời (kính robot Mini-MegaTORTORA).",
+       "url": "https://www.sao.ru/lynx/en/",
+       "researchers": {
+        "people": [
+         {
+          "name": "Grigory Beskin",
+          "role": "Trưởng nhóm",
+          "url": "https://www.sao.ru/lynx/en/staff"
+         },
+         {
+          "name": "Vladimir Plokhotnichenko",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.sao.ru/lynx/en/staff"
+         },
+         {
+          "name": "Sergey Karpov",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.sao.ru/lynx/en/staff"
+         },
+         {
+          "name": "Vladimir Sokolov",
+          "role": "Nghiên cứu viên cao cấp",
+          "url": "https://www.sao.ru/lynx/en/staff"
+         },
+         {
+          "name": "Tatiana Sokolova",
+          "role": "Kỹ sư",
+          "url": "https://www.sao.ru/lynx/en/staff"
+         },
+         {
+          "name": "Tatiana Tupolova",
+          "role": "Kỹ sư",
+          "url": "https://www.sao.ru/lynx/en/staff"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://www.sao.ru/lynx/en/staff"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "kazan",
+   "city": "Kazan",
+   "coordinates": [
+    49.12,
+    55.79
+   ],
+   "institutions": [
+    {
+     "name": "Kazan Federal University — Engelhardt Astronomical Observatory",
+     "type": "university",
+     "research": "Thiên văn và trắc địa vũ trụ: sao, thiên hà, quan sát vật thể gần Trái Đất, vật lý Mặt Trời.",
+     "url": "https://kpfu.ru/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://kpfu.ru/",
+     "scopeNote": "Tên theo hướng nghiên cứu trên trang bộ môn; trang không ghi chức danh.",
+     "units": [
+      {
+       "name": "Department of Astronomy and Space Geodesy",
+       "kind": "Nhóm nghiên cứu",
+       "parent": "Kazan Federal University",
+       "topics": "Đo sao, sao chổi–sao băng, trắc địa Mặt Trăng, sao đôi gần, khí quyển sao non-LTE, thiên văn ngoài thiên hà, kính RTT150.",
+       "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy",
+       "researchers": {
+        "people": [
+         {
+          "name": "I. F. Bikmaev",
+          "role": "Trưởng bộ môn",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         },
+         {
+          "name": "A. I. Nefedyeva",
+          "role": "Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu)",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         },
+         {
+          "name": "V. V. Lapaeva",
+          "role": "Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu)",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         },
+         {
+          "name": "R. I. Gumerov",
+          "role": "Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu)",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         },
+         {
+          "name": "O. I. Belkovich",
+          "role": "Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu)",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         },
+         {
+          "name": "V. V. Andreev",
+          "role": "Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu)",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         },
+         {
+          "name": "E. D. Kondratyeva",
+          "role": "Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu)",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         },
+         {
+          "name": "M. G. Ishmukhametova",
+          "role": "Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu)",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         },
+         {
+          "name": "Yu. A. Nefedyev",
+          "role": "Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu)",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         },
+         {
+          "name": "N. G. Rizvanov",
+          "role": "Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu)",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         },
+         {
+          "name": "M. I. Shpekin",
+          "role": "Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu)",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         },
+         {
+          "name": "N. K. Petrova",
+          "role": "Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu)",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         },
+         {
+          "name": "G. V. Zhukov",
+          "role": "Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu)",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         },
+         {
+          "name": "R. Ya. Zhuchkov",
+          "role": "Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu)",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         },
+         {
+          "name": "V. V. Shimanskiy",
+          "role": "Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu)",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         },
+         {
+          "name": "V. F. Suleimanov",
+          "role": "Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu)",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         },
+         {
+          "name": "N. A. Sakhibullin",
+          "role": "Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu)",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         },
+         {
+          "name": "N. N. Shimanskaya",
+          "role": "Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu)",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         },
+         {
+          "name": "D. Ivanova",
+          "role": "Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu)",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         },
+         {
+          "name": "A. I. Galeev",
+          "role": "Chưa rõ (trang chỉ liệt kê theo hướng nghiên cứu)",
+          "url": "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+         }
+        ],
+        "external": [],
+        "sources": [
+         "https://kpfu.ru/eng/academic-units/physics-mathematics-and-it/institute-of-physics/structure/departments/department-of-astronomy-and-cosmic-geodesy"
+        ],
+        "note": "",
+        "checked": "2026-11-28"
+       }
+      }
+     ],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "yekaterinburg",
+   "city": "Yekaterinburg",
+   "coordinates": [
+    60.6,
+    56.84
+   ],
+   "institutions": [
+    {
+     "name": "Ural Federal University — Kourovka Astronomical Observatory",
+     "type": "university",
+     "research": "Sao biến quang, cụm sao, thiên văn hoá học, khảo sát quang học.",
+     "url": "https://urfu.ru/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://urfu.ru/",
+     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ]
+  },
+  {
+   "id": "troitsk",
+   "city": "Troitsk (Moskva)",
+   "coordinates": [
+    37.3,
+    55.48
+   ],
+   "institutions": [
+    {
+     "name": "IZMIRAN — Pushkov Institute of Terrestrial Magnetism, Ionosphere and Radio Wave Propagation",
+     "type": "institute",
+     "research": "Vật lý Mặt Trời, thời tiết không gian, tia vũ trụ.",
+     "url": "https://www.izmiran.ru",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.izmiran.ru",
+     "scopeNote": "Bổ sung khi rà soát 28/11/2026; chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    },
+    {
+     "name": "Institute for Nuclear Research of the Russian Academy of Sciences (INR RAS)",
+     "type": "institute",
+     "research": "Vật lý thiên văn hạt: kính neutrino Baikal-GVD, Đài quan sát neutrino Baksan, tia vũ trụ, vũ trụ học lý thuyết.",
+     "url": "https://www.inr.ru/",
+     "coverage": "partial",
+     "structure": "",
+     "structureUrl": "https://www.inr.ru/",
+     "scopeNote": "Mới thêm cơ quan (11/2026); chưa lấy danh sách người.",
+     "units": [],
+     "networks": []
+    }
+   ],
+   "offset": [
+    12.0,
+    10.0
+   ]
+  }
+ ],
+ "networks": {},
+ "country": "RUS",
+ "checked": "2026-11-28",
+ "pin": 5,
+ "coordinateNote": "Chỉ phần châu Âu của Nga (tới dãy Ural); toạ độ là tâm thành phố.",
+ "listSource": "https://www.inasan.ru/"
+}
