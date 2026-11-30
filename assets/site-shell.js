@@ -342,7 +342,6 @@
 
           <div class="site-footer__copyright">
             © <span id="footer-year"></span> Hub for Exploration Opportunities.<br>
-            <a href="${localeHref(locale, "licensing.html")}">${locale === "vi" ? "Nội dung HEO: CC BY 4.0 · Mã nguồn HEO: MIT. Ảnh và tài nguyên bên thứ ba có quyền riêng." : locale === "fr" ? "Contenu HEO : CC BY 4.0 · Code HEO : MIT. Images et ressources tierces : droits distincts." : "HEO content: CC BY 4.0 · HEO code: MIT. Images and third-party assets have separate rights."}</a>
           </div>
         </div>
       </footer>
