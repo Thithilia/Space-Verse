@@ -336,7 +336,6 @@
               <a href="${researchHref}">Research</a>
               <a href="${contactHref}">Contact</a>
               <a href="https://github.com/Thithilia/Space-Verse">Github</a>
-              <a href="${localeHref(locale, "licensing.html")}">${locale === "vi" ? "Bản quyền & giấy phép" : locale === "fr" ? "Droits & licences" : "Copyright & licenses"}</a>
             </div>
           </div>
 
