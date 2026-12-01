@@ -37,6 +37,7 @@
       "resources/optics.html",
       "resources/electronics.html",
       "resources/satellite-technology.html",
+      "resources/remote-sensing.html",
       "resources/fluid-mechanics.html",
       "resources/earth-science.html",
       "resources/QM.html",
@@ -236,7 +237,7 @@
     const favicon = document.querySelector('link[rel~="icon"]') || document.createElement("link");
     favicon.rel = "icon";
     favicon.type = "image/png";
-    favicon.href = `${root}assets/favicon.png`;
+    favicon.href = `${root}assets/favicon.png?v=20260821`;
     favicon.sizes = "96x96";
     if (!favicon.parentNode) document.head.appendChild(favicon);
   }
@@ -311,9 +312,14 @@
 
   function renderFooter() {
     if (!footerRoot) return;
-    const researchHref = locale === "vi" ? localeHref(locale, "fields/astrophysics-&-cosmology.html") : localeHref(locale, "projects.html");
-    const materialHref = locale === "vi" ? localeHref(locale, "resources.html") : localeHref(locale, "index.html");
+    const researchHref = locale === "vi" ? localeHref(locale, "fields/astrophysics-&-cosmology.html") : localeHref(locale, "research.html");
+    const materialHref = locale === "vi" ? localeHref(locale, "resources.html") : localeHref(locale, "resources.html");
     const contactHref = "mailto:contact.space-verse@gmail.com";
+    const labels = {
+      vi: { material: "Tài liệu", about: "Về chúng tôi", research: "Nghiên cứu", contact: "Liên hệ", mascotAlt: "HEO đeo kính râm" },
+      en: { material: "Resources", about: "About Us", research: "Research", contact: "Contact", mascotAlt: "HEO wearing sunglasses" },
+      fr: { material: "Ressources", about: "À propos", research: "Recherche", contact: "Contact", mascotAlt: "HEO avec des lunettes de soleil" }
+    }[locale] || { material: "Resources", about: "About Us", research: "Research", contact: "Contact", mascotAlt: "HEO wearing sunglasses" };
     footerRoot.innerHTML = `
       <footer class="site-footer">
         <div class="site-footer__inner">
@@ -324,18 +330,18 @@
             </span>
             <span>Hub for Exploration Opportunities</span>
           </a>
-            <img class="site-footer__mascot" src="${root}image/coolheo.png" alt="HEO đeo kính râm" width="1254" height="1254" loading="lazy">
+            <img class="site-footer__mascot" src="${root}image/coolheo.png" alt="${labels.mascotAlt}" width="1254" height="1254" loading="lazy">
           </div>
 
           <div class="site-footer__nav">
             <div class="site-footer__primary-links" aria-label="Footer primary links">
-              <a href="${materialHref}">Material</a>
+              <a href="${materialHref}">${labels.material}</a>
             </div>
             <div class="site-footer__secondary-links" aria-label="Footer secondary links">
-              <a href="${localeHref(locale, "about.html")}">About Us</a>
-              <a href="${researchHref}">Research</a>
-              <a href="${contactHref}">Contact</a>
-              <a href="https://github.com/Thithilia/Space-Verse">Github</a>
+              <a href="${localeHref(locale, "about.html")}">${labels.about}</a>
+              <a href="${researchHref}">${labels.research}</a>
+              <a href="${contactHref}">${labels.contact}</a>
+              <a href="https://github.com/Thithilia/Space-Verse">GitHub</a>
             </div>
           </div>
 
