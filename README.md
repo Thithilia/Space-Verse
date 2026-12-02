@@ -2,7 +2,7 @@ Hub for Exploration Opportunities - HEO is a community project aimed at providin
 
 Access the web here: [thithilia.github.io/Space-Verse/](https://thithilia.github.io/Space-Verse/)
 
-Contributors: Do Quoc Trong, Nguyen Phu Huy.
+Contributors: Do Quoc Trong, Nguyen Phu Huy, Luong Dinh Linh Chi.
 
 If you have any questions, or encounter incorrect information or typos, thank you to shoot me an email through trong.q.do.space@gmail.com
 
